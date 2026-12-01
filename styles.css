@@ -1254,3 +1254,12 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-covers { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 2rem; }
   .propositum-covers img { width: calc((100% - 1.2rem) / 3); max-width: 112px; }
 }
+/* chaque pochette mène à sa recherche Spotify ; légende sous la grille. */
+.propositum-covers a { display: block; transition: opacity .15s ease; }
+.propositum-covers a:hover, .propositum-covers a:focus-visible { opacity: .75; }
+.propositum-covers-caption { margin: .9rem 0 0; color: #555; font-style: italic; font-size: 1rem; }
+.propositum-covers-caption .content-link { font-size: inherit; font-style: normal; }
+@media (max-width: 640px) {
+  .propositum-covers a { width: calc((100% - 1.2rem) / 3); max-width: 112px; }
+  .propositum-covers a img { width: 100%; max-width: none; }
+}
