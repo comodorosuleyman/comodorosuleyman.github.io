@@ -66,6 +66,7 @@ body.home .scene:has(.index-back) { max-width: calc(100vw - 208px); }
   .mobile-badges a img[src^="badge-argumentum"] { width: 156px; }
   .mobile-badges a img[src^="badge-agenda"] { width: 109px; }
   .mobile-badges a img[src^="badge-contact"] { width: 127.67px; }
+  .mobile-badges a img[src^="badge-contactus"] { width: 150px; }
   .mobile-badges a img[src^="badge-imagines"] { width: 153.33px; }
   .mobile-badges a:hover, .mobile-badges a:focus-visible { opacity: .7; }
 }
@@ -1337,3 +1338,9 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-chaumont-caption { position: absolute; left: calc(100% + 5px); bottom: 12%; width: 17vw; margin: 0; font-size: .58rem; text-align: left; }
   .propositum-text-b { margin-top: 10.5%; }
 }
+/* CONTACT(US) (nouveau lettrage, plus allongé) : même largeur que
+   l'ancien cartouche dans le bandeau, pour ne pas le faire passer sur
+   deux lignes. */
+nav.menu a img[src^="titre-contactus"] { height: 33px; }
+@media (min-width: 641px) { nav.menu a img[src^="titre-contactus"] { height: 39px; } }
+@media (max-width: 640px) { nav.menu a img[src^="titre-contactus"] { height: 24px; } }
