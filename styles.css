@@ -1298,4 +1298,3 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
   .concert-photos-grid { columns: 2; column-gap: .7rem; }
 }
-.concert-photos .photo-credit { font-style: normal; font-size: .75rem; color: #777; }
