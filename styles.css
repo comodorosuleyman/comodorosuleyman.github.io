@@ -1314,9 +1314,18 @@ html:has(.newhome-stage) { background: #000; }
    positions en % mesurées sur les images, la suite du texte (-b) est
    décalée d'autant (marge en % de la largeur, donc proportionnelle). */
 .propositum-a { position: relative; }
-.propositum-chaumont { position: absolute; left: 64.71%; top: 89%; width: 4.8%; height: auto; transform: translateX(-50%); }
-.propositum-text-b { margin-top: 11.1%; }
+/* desktop : texte d'un seul tenant (image d'origine) et sculpture dans la
+   marge droite, à hauteur de la ligne « Gilles Chaumont » (demande
+   explicite). Sous 1200px, le texte se resserre pour laisser la marge. */
+.propositum-b-mobile { display: none; }
+.propositum-chaumont { position: absolute; left: calc(100% + 1.5rem); top: calc(50.5% - 68px); width: 48px; height: auto; }
+@media (min-width: 641px) and (max-width: 1199px) {
+  .propositum-page .manuscript-wrap { margin-right: 80px; }
+}
+/* mobile (et texte déplié d'Imagines) : texte en deux parties, sculpture
+   sous « TOTAL », dans le blanc laissé par les lignes plus courtes. */
 @media (max-width: 640px) {
-  .propositum-chaumont { left: 74.96%; top: 79.76%; width: 10%; }
+  .propositum-b-mobile { display: block; }
+  .propositum-chaumont { left: 74.96%; top: 79.76%; width: 10%; transform: translateX(-50%); }
   .propositum-text-b { margin-top: 10.5%; }
 }
