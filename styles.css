@@ -1278,13 +1278,8 @@ html:has(.newhome-stage) { background: #000; }
   /* nom en rouge (lettrage de l'accueil), qui s'éclaire au toucher, au
      survol et tant que le texte est déplié : version rouge clair superposée. */
   .galerie-propositum-toggle { display: flex; align-items: center; justify-content: center; gap: .5rem; width: 100%; margin: 0 auto; padding: 0; border: 0; background: none; }
-  /* « About » en texte (pas de lettrage dessiné pour ce mot), même rouge,
-     qui s'éclaire avec le nom. */
-  .galerie-propositum-about { font-family: Georgia, serif; font-size: 1.1rem; letter-spacing: .08em; color: var(--rouge); transition: color .2s ease; }
-  .galerie-propositum-name { position: relative; display: block; width: 70%; }
+  .galerie-propositum-name { position: relative; display: block; width: 82%; }
   .galerie-propositum-toggle img { display: block; width: 100%; height: auto; }
-  .galerie-propositum-toggle:hover .galerie-propositum-about, .galerie-propositum-toggle:focus-visible .galerie-propositum-about,
-  .galerie-propositum-toggle:active .galerie-propositum-about, .galerie-propositum-toggle[aria-expanded="true"] .galerie-propositum-about { color: #c42b2b; }
   .galerie-propositum-toggle .galerie-propositum-glow { position: absolute; inset: 0; opacity: 0; transition: opacity .2s ease; }
   .galerie-propositum-toggle:hover .galerie-propositum-glow, .galerie-propositum-toggle:focus-visible .galerie-propositum-glow,
   .galerie-propositum-toggle:active .galerie-propositum-glow, .galerie-propositum-toggle[aria-expanded="true"] .galerie-propositum-glow { opacity: 1; }
