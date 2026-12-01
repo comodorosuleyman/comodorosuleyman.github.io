@@ -1286,3 +1286,15 @@ html:has(.newhome-stage) { background: #000; }
 .legal-back a { display: inline-block; transition: opacity .2s ease; }
 .legal-back img { display: block; height: 70px; width: auto; }
 .legal-back a:hover, .legal-back a:focus-visible { opacity: .6; }
+/* Argumentum : photos de concert (noir et blanc légèrement jauni, même
+   courbe de patine que les dessins, atténuée), en colonnes qui gardent
+   le format de chaque photo : 4 sur desktop, 2 sur mobile. */
+.concert-photos { margin: 3rem 0 0; text-align: left; }
+.concert-photos h3 { margin: 0 0 1rem; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rouge); text-align: center; }
+.concert-photos-grid { columns: 4; column-gap: 1rem; }
+.concert-photos figure { margin: 0 0 1rem; break-inside: avoid; }
+.concert-photos img { display: block; width: 100%; height: auto; }
+.concert-photos figcaption { margin-top: .35rem; font-size: .82rem; font-style: italic; color: #555; line-height: 1.35; }
+@media (max-width: 640px) {
+  .concert-photos-grid { columns: 2; column-gap: .7rem; }
+}
