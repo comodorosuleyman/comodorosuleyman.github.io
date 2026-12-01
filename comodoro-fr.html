@@ -75,7 +75,13 @@
 <script>
 // mobile : un seul renvoi, « Back to Index » vers l'index d'où l'on vient
 // (index dessins si on arrive depuis lui : ?from=imagines).
-if (/[?&]from=imagines\b/.test(location.search)) document.getElementById("back-index").href = "index-imagines.html";
+// bifurcation : seulement vers l'autre partie (diapason depuis les dessins, plume depuis la musique)
+var fromImagines = /[?&]from=imagines\b/.test(location.search);
+if (fromImagines) document.getElementById("back-index").href = "index-imagines.html";
+document.querySelectorAll("nav.menu a.menu-fork").forEach(function (a) {
+  var toImagines = a.getAttribute("href") === "index-imagines.html";
+  if (toImagines === fromImagines) a.remove();
+});
 </script>
 </body>
 </html>
