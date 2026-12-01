@@ -1377,3 +1377,13 @@ html:has(.newhome-stage) { background: #000; }
 nav.menu a img[src^="titre-contactus"] { height: 33px; }
 @media (min-width: 641px) { nav.menu a img[src^="titre-contactus"] { height: 39px; } }
 @media (max-width: 640px) { nav.menu a img[src^="titre-contactus"] { height: 24px; } }
+/* page Comodoro (mobile) : un seul renvoi, Back to Index (demande explicite). */
+@media (max-width: 640px) { nav.menu a.menu-desktop-only { display: none; } }
+/* page Comodoro (mobile) : à droite du Back to Index, la bifurcation -
+   plume (index dessins) et diapason (index musique), comme sur l'accueil. */
+@media (max-width: 640px) {
+  nav.menu a.menu-fork img { height: 46px; width: auto; }
+  nav.menu a#back-index { margin-right: auto; }
+  nav.menu a.menu-fork { margin-right: 0; }
+  nav.menu a.menu-fork + a.menu-fork { margin-left: -.2rem; }
+}
