@@ -1237,3 +1237,9 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
   .propositum-page { margin-top: 2rem; }
 }
+/* Propositum n'a pas de frise : le renvoi diapason (-> index musique) se
+   place en bas à droite, sous le texte, au lieu d'être en absolu dans
+   .frame-page. Desktop uniquement, comme ailleurs. */
+@media (min-width: 641px) {
+  .propositum-page .cross-nav { position: static; width: 150px; margin: 3rem 0 0 auto; }
+}
