@@ -1275,3 +1275,8 @@ html:has(.newhome-stage) { background: #000; }
   .galerie-propositum { display: block; padding: 2rem 1rem 1rem; text-align: center; }
   .galerie-propositum-text { display: block; width: 100%; height: auto; }
 }
+/* liens vers les musiciens et groupes cités dans la biographie
+   (Argumentum) : discrets, dans le fil du texte - même police, rouge du
+   site, soulignement fin. */
+.bio-link { color: var(--rouge); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; transition: color .15s ease; }
+.bio-link:hover, .bio-link:focus-visible { color: #000; }
