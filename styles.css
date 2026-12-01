@@ -1216,10 +1216,14 @@ html:has(.newhome-stage) { background: #000; }
 .cross-nav { display: none; }
 @media (min-width: 641px) {
   .cross-nav { position: absolute; z-index: 2; right: 12.5%; bottom: 12%; width: 11%; display: flex; align-items: flex-end; gap: 6%; text-decoration: none; transition: opacity .15s ease; }
-  .cross-nav img { display: block; height: auto; }
+  /* chaque dessin existe en noir et en rouge (-red.png), superposés : au
+     survol, le rouge apparaît par-dessus le noir (demande explicite). */
+  .cross-nav-arrow, .cross-nav-icon { position: relative; display: block; }
+  .cross-nav img { display: block; width: 100%; height: auto; }
+  .cross-nav img.cross-nav-hover { position: absolute; inset: 0; opacity: 0; transition: opacity .15s ease; }
+  .cross-nav:hover img.cross-nav-hover, .cross-nav:focus-visible img.cross-nav-hover { opacity: 1; }
   .cross-nav-arrow { width: 20%; flex-shrink: 0; }
-  .cross-nav-icon { flex: 1; min-width: 0; width: 100%; }
-  .cross-nav:hover, .cross-nav:focus-visible { opacity: .6; }
+  .cross-nav-icon { flex: 1; min-width: 0; }
   /* contact : "Mentions légales" passe en bas à gauche sur desktop pour
      laisser le coin bas-droit au renvoi croisé (ils se chevauchaient). */
   .frame-content .legal-link { align-self: flex-start; }
