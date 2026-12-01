@@ -1266,13 +1266,19 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
 
 }
-/* mobile : le contenu de Propositum (texte manuscrit recomposé + pochettes
-   Los Gusanos) s'affiche en haut de la galerie Imagines, avant la frise
-   des dessins (demande explicite). Absent sur desktop, où Propositum a
+/* mobile : en haut de la galerie Imagines, avant la frise, le nom
+   « Comodoro Süleyman » ; un toucher déplie le contenu de Propositum
+   (texte manuscrit recomposé + pochettes Los Gusanos). Absent sur desktop, où Propositum a
    sa propre page. */
 .galerie-propositum { display: none; }
 @media (max-width: 640px) {
-  .galerie-propositum { display: block; padding: 2rem 1rem 1rem; text-align: center; }
+  .galerie-propositum { display: block; padding: 1.2rem 1rem .6rem; text-align: center; }
+  /* le nom (lettrage de la page d'accueil) est un bouton qui déplie le
+     texte manuscrit et les pochettes (demande explicite). */
+  .galerie-propositum-toggle { display: block; width: 78%; margin: 0 auto; padding: 0; border: 0; background: none; transition: opacity .2s ease; }
+  .galerie-propositum-toggle img { display: block; width: 100%; height: auto; }
+  .galerie-propositum-toggle:active { opacity: .7; }
+  .galerie-propositum-body { padding-top: 1.2rem; }
   .galerie-propositum-text { display: block; width: 100%; height: auto; }
 }
 /* liens vers les musiciens et groupes cités dans la biographie
