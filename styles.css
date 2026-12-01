@@ -1228,3 +1228,12 @@ html:has(.newhome-stage) { background: #000; }
      laisser le coin bas-droit au renvoi croisé (ils se chevauchaient). */
   .frame-content .legal-link { align-self: flex-start; }
 }
+
+/* page Propositum (pendant dessin d'Argumentum) : le texte manuscrit
+   détouré (encre seule, fond transparent), centré ; sur mobile, la
+   version recomposée en lignes courtes (propositum-text-mobile.png). */
+.propositum-page { max-width: 1000px; margin-top: 4rem; }
+.propositum-page img.propositum-text { width: 100%; }
+@media (max-width: 640px) {
+  .propositum-page { margin-top: 2rem; }
+}
