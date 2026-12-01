@@ -1244,14 +1244,13 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-page .cross-nav { position: static; width: 150px; margin: 3rem 0 0 auto; }
 }
 /* pochettes réalisées pour Los Gusanos, à la suite du texte manuscrit :
-   une rangée de 7 sur desktop, 3 + 3 + 1 (centrée) sur mobile. Sources de
+   2 rangées de 4 sur desktop, 3 + 3 + 2 (centrées) sur mobile. Sources de
    225px seulement : largeur plafonnée (150px desktop, 112px mobile) pour
    ne pas trop les agrandir - à remplacer par les fichiers d'origine. */
-.propositum-covers { display: grid; grid-template-columns: repeat(7, minmax(0, 150px)); justify-content: center; gap: 1rem; margin: 3rem 0 0; }
+.propositum-covers { display: grid; grid-template-columns: repeat(4, minmax(0, 150px)); justify-content: center; gap: 1rem; margin: 3rem 0 0; }
 .propositum-covers img { display: block; width: 100%; height: auto; aspect-ratio: 1; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
 @media (max-width: 640px) {
-  /* 7 pochettes : flex centré pour que la dernière, seule sur sa ligne,
-     reste au milieu (3 + 3 + 1). */
+  /* flex centré pour que la dernière ligne incomplète reste au milieu. */
   .propositum-covers { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 2rem; }
   .propositum-covers img { width: calc((100% - 1.2rem) / 3); max-width: 112px; }
 }
