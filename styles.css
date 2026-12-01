@@ -1244,15 +1244,15 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-page .cross-nav { position: static; width: 150px; margin: 3rem 0 0 auto; }
 }
 /* pochettes réalisées pour Los Gusanos, à la suite du texte manuscrit :
-   2 rangées de 4 sur desktop, 3 + 3 + 2 (centrées) sur mobile. Sources de
+   2 rangées de 4 sur desktop, 3 + 3 + 2 (calées à gauche) sur mobile. Sources de
    225px seulement : largeur plafonnée (150px desktop, 112px mobile) pour
    ne pas trop les agrandir - à remplacer par les fichiers d'origine. */
 .propositum-covers { display: grid; grid-template-columns: repeat(4, minmax(0, 150px)); justify-content: center; gap: 1rem; margin: 3rem 0 0; }
 .propositum-covers img { display: block; width: 100%; height: auto; aspect-ratio: 1; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
 @media (max-width: 640px) {
-  /* flex centré pour que la dernière ligne incomplète reste au milieu. */
-  .propositum-covers { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin-top: 2rem; }
-  .propositum-covers img { width: calc((100% - 1.2rem) / 3); max-width: 112px; }
+  /* grille de 3 colonnes : la dernière ligne incomplète reste calée à
+     gauche (demande explicite), sous les premières colonnes. */
+  .propositum-covers { grid-template-columns: repeat(3, minmax(0, 112px)); gap: .6rem; margin-top: 2rem; }
 }
 /* chaque pochette mène à sa recherche Spotify ; légende sous la grille. */
 .propositum-covers a { display: block; transition: opacity .15s ease; }
@@ -1260,8 +1260,7 @@ html:has(.newhome-stage) { background: #000; }
 .propositum-covers-caption { margin: .9rem 0 0; color: #555; font-style: italic; font-size: 1rem; }
 .propositum-covers-caption .content-link { font-size: inherit; font-style: normal; }
 @media (max-width: 640px) {
-  .propositum-covers a { width: calc((100% - 1.2rem) / 3); max-width: 112px; }
-  .propositum-covers a img { width: 100%; max-width: none; }
+
 }
 /* mobile : le contenu de Propositum (texte manuscrit recomposé + pochettes
    Los Gusanos) s'affiche en haut de la galerie Imagines, avant la frise
