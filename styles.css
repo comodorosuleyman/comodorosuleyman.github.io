@@ -66,8 +66,10 @@ body.home .scene:has(.index-back) { max-width: calc(100vw - 208px); }
   .mobile-badges a img[src^="badge-argumentum"] { width: 156px; }
   .mobile-badges a img[src^="badge-agenda"] { width: 109px; }
   .mobile-badges a img[src^="badge-contact"] { width: 127.67px; }
-  .mobile-badges a img[src^="badge-contactus"] { width: 150px; }
   .mobile-badges a img[src^="badge-imagines"] { width: 153.33px; }
+  .mobile-badges a img[src^="badge-propositum"] { width: 129px; }
+  .mobile-badges a img[src^="badge-tabulae"] { width: 128px; }
+  .mobile-badges a img[src^="badge-contactus"] { width: 150px; }
   .mobile-badges a:hover, .mobile-badges a:focus-visible { opacity: .7; }
 }
 
@@ -180,6 +182,9 @@ nav.menu a:hover, nav.menu a:focus-visible { opacity: .6; }
 /* le cartouche : bande vide entre les deux filets ornés en haut du cadre */
 .frame-title { position: absolute; left: 3.58%; top: 4.68%; width: 88.65%; height: 5.26%; display: flex; align-items: center; justify-content: center; }
 .frame-title img { max-width: 100%; max-height: 100%; object-fit: contain; }
+/* galerie : titre TABULAE sur mobile seulement (<picture>), sans que
+   l'enveloppe <picture> casse le dimensionnement de l'image. */
+.frame-title picture { display: contents; }
 /* scrollbar-gutter:stable both-edges - quand le contenu dépasse en hauteur
    (fréquent sur téléphone) et qu'une scrollbar verticale apparaît, elle
    grignote la largeur utilisable d'un seul côté (droite) ; sans ça,
@@ -1267,26 +1272,6 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
 
 }
-/* mobile : en haut de la galerie Imagines, avant la frise, le nom
-   « Comodoro Süleyman » ; un toucher déplie le texte manuscrit de
-   Propositum. Les pochettes Los Gusanos restent toujours visibles. Absent sur desktop, où Propositum a
-   sa propre page. */
-.galerie-propositum { display: none; }
-@media (max-width: 640px) {
-  .galerie-propositum { display: block; padding: 1.2rem 1rem .6rem; text-align: center; }
-  /* le nom (lettrage de la page d'accueil) est un bouton qui déplie le
-     texte manuscrit et les pochettes (demande explicite). */
-  /* nom en rouge (lettrage de l'accueil), qui s'éclaire au toucher, au
-     survol et tant que le texte est déplié : version rouge clair superposée. */
-  .galerie-propositum-toggle { display: flex; align-items: center; justify-content: center; gap: .5rem; width: 100%; margin: 0 auto; padding: 0; border: 0; background: none; }
-  .galerie-propositum-name { position: relative; display: block; width: 82%; }
-  .galerie-propositum-toggle img { display: block; width: 100%; height: auto; }
-  .galerie-propositum-toggle .galerie-propositum-glow { position: absolute; inset: 0; opacity: 0; transition: opacity .2s ease; }
-  .galerie-propositum-toggle:hover .galerie-propositum-glow, .galerie-propositum-toggle:focus-visible .galerie-propositum-glow,
-  .galerie-propositum-toggle:active .galerie-propositum-glow, .galerie-propositum-toggle[aria-expanded="true"] .galerie-propositum-glow { opacity: 1; }
-  .galerie-propositum-body { padding-top: 1.2rem; }
-  .galerie-propositum-text { display: block; width: 100%; height: auto; }
-}
 /* liens vers les musiciens et groupes cités dans la biographie
    (Argumentum) : discrets, dans le fil du texte - même police, rouge du
    site, sans soulignement (demande explicite), noir au survol. */
@@ -1337,6 +1322,53 @@ html:has(.newhome-stage) { background: #000; }
   /* mobile : mention à côté de la sculpture (à droite), pas dessous. */
   .propositum-chaumont-caption { position: absolute; left: calc(100% + 5px); bottom: 12%; width: 17vw; margin: 0; font-size: .58rem; text-align: left; }
   .propositum-text-b { margin-top: 10.5%; }
+}
+/* ===== structure mobile (demande explicite) : Home = plume + diapason
+   (dessin de l'ordinateur recadré sur les deux objets et la bestiole) ;
+   la plume mène à l'index dessins (index-imagines.html : bestiole dans le
+   couloir + Propositum, Imagines, Contact), le diapason à l'Index musique
+   (libellule au tambour jaunie + panneaux musique). ===== */
+.newhome-zone-mobile { display: none; }
+@media (max-width: 640px) {
+  body.home .newhome-stage { display: block; width: 175vw; flex-shrink: 0; }
+  body.home:has(.newhome-stage) { background: #000; }
+  body.home .newhome-zone-plume:not(.newhome-zone-mobile) { display: none; }
+  body.home .newhome-zone-mobile { display: block; }
+}
+/* retour vers Home sur les deux index mobiles : souris + « BACK », en bas
+   à gauche (comme sur l'Index ordinateur). */
+.mobile-back { display: none; }
+@media (max-width: 640px) {
+  .mobile-back { position: fixed; left: .7rem; bottom: .8rem; z-index: 10; display: flex; flex-direction: column; align-items: center; gap: .2rem; }
+  .mobile-back img { display: block; height: auto; }
+  .mobile-back-arrow { width: 34px; transform: rotate(90deg); }
+  .mobile-back-label { width: 52px; }
+}
+/* index dessins : pas encore de version ordinateur - l'affiche mobile,
+   entière, centrée sur fond sombre, en attendant le dessin dédié. */
+@media (min-width: 641px) {
+  body.index-imagines .scene-mobile { display: block; position: fixed; inset: 0; }
+  body.index-imagines .poster-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+  body.index-imagines .mobile-title-link { position: fixed; left: 50%; top: 2%; width: min(40vw, 420px); transform: translateX(-50%); z-index: 10; }
+  body.index-imagines .mobile-title-img { display: block; width: 100%; }
+  body.index-imagines .mobile-badges { position: fixed; right: 2rem; bottom: 2rem; z-index: 10; display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
+  body.index-imagines .mobile-badges img { display: block; width: auto; height: 34px; }
+  body.index-imagines .mobile-back { display: flex; position: fixed; left: 2rem; bottom: 2rem; flex-direction: column; align-items: center; gap: .3rem; }
+  body.index-imagines .mobile-back img { display: block; }
+  body.index-imagines .mobile-back-arrow { width: 50px; transform: rotate(90deg); }
+  body.index-imagines .mobile-back-label { width: 72px; }
+}
+/* Home mobile : IMAGINES sous la plume, MUSICA sous le diapason
+   (lettrages dessinés, label-imagines.png / label-musica.png). Placés
+   juste sous la scène (hauteur = 175vw / 1.46307, centrée). */
+.home-label { display: none; }
+@media (max-width: 640px) {
+  .home-label { display: block; position: fixed; z-index: 5; top: calc(50% + 59.8vw + .6rem); transform: translateX(-50%); font-family: Georgia, serif; font-size: 1.05rem; letter-spacing: .14em; text-transform: uppercase; color: #a01c1c; text-decoration: none; }
+  .home-label-imagines { left: 20.5%; }
+  .home-label-imagines { top: calc(50% + 59.8vw + .1rem); }
+  .home-label-musica { left: 79.5%; top: calc(50% + 59.8vw + .1rem); }
+  .home-label img { display: block; width: 30vw; height: auto; }
+  .home-label-imagines img { width: 36vw; }
 }
 /* CONTACT(US) (nouveau lettrage, plus allongé) : même largeur que
    l'ancien cartouche dans le bandeau, pour ne pas le faire passer sur
