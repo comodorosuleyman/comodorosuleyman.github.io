@@ -16,8 +16,9 @@ Je parle français : réponds-moi en français.
 
 - Chaque page existe en **4 langues** : anglais (sans suffixe), français (`-fr`), espagnol (`-es`) et roumain (`-ro`).
   Exemple : `audio.html`, `audio-fr.html`, `audio-es.html`, `audio-ro.html`.
-- Pages : `index` (accueil illustré cliquable), `audio`, `video`, `codex`, `argumentum`, `agenda`, `contact`, `comodoro`, `mentions-legales`.
-- `index.html` est la page d'entrée (canonique `/`). `galerie.html` et `galerie-2.html` (« Imagines ») n'existent qu'en anglais.
+- Vocabulaire (demande explicite) : **« Home »** = `index.html`, la page d'entrée (canonique `/`, plume et diapason, anglais seulement). **« Index »** = `index-page.html` et ses traductions `index-fr.html`, `index-es.html`, `index-ro.html`, l'accueil illustré cliquable de la partie musique. Les noms de fichiers ne changent pas (`index.html` doit rester la racine du site).
+- Pages musique : Index, `audio`, `video`, `codex`, `argumentum`, `agenda`, `contact`, `comodoro`, `mentions-legales`.
+- Pages dessins : `galerie.html`, `galerie-2.html`, `galerie-3.html` (« Imagines ») et `propositum.html`, en anglais seulement.
 - **Règle : toute modification de contenu, de structure ou de lien doit être reportée dans les 4 versions**, sauf si je dis le contraire. Adapte la traduction, sans recopier mot à mot.
 - Chaque page contient ses balises SEO (title, description, canonical, Open Graph, parfois JSON-LD). Mets-les à jour en même temps que le contenu. Ajoute toute nouvelle page à `sitemap.xml`.
 
