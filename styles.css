@@ -50,7 +50,8 @@ body.home .scene:has(.index-back) { max-width: calc(100vw - 208px); }
      de visages à gauche. */
   .mobile-title-link { position: fixed; left: 5%; top: 1.5%; width: 90%; height: 11%; z-index: 10; }
   .mobile-title-img { display: block; width: 100%; height: 100%; object-fit: contain; }
-  .mobile-badges { position: fixed; right: .8rem; bottom: .8rem; z-index: 10; display: flex; flex-direction: column; align-items: flex-end; gap: .45rem; }
+  /* panneaux agrandis (x1.35, demande explicite : trop petits) */
+  .mobile-badges { position: fixed; right: .8rem; bottom: .8rem; z-index: 10; display: flex; flex-direction: column; align-items: flex-end; gap: .55rem; }
   .mobile-badges a { display: block; text-decoration: none; transition: opacity .2s ease; }
   /* badge-*.png : cartouches dédiées au mobile, tirées des titre-*.png
      (inchangés sur ordinateur) - déjà en noir et blanc, recadrées sur le
@@ -60,16 +61,16 @@ body.home .scene:has(.index-back) { max-width: calc(100vw - 208px); }
      écrans de téléphone. Largeur = taille d'affichage (fichier / 3),
      taille des lettres identique à avant. */
   .mobile-badges a img { display: block; height: auto; }
-  .mobile-badges a img[src^="badge-audio"] { width: 83px; }
-  .mobile-badges a img[src^="badge-video"] { width: 84.33px; }
-  .mobile-badges a img[src^="badge-codex"] { width: 101px; }
-  .mobile-badges a img[src^="badge-argumentum"] { width: 156px; }
-  .mobile-badges a img[src^="badge-agenda"] { width: 109px; }
-  .mobile-badges a img[src^="badge-contact"] { width: 127.67px; }
-  .mobile-badges a img[src^="badge-imagines"] { width: 153.33px; }
-  .mobile-badges a img[src^="badge-propositum"] { width: 129px; }
-  .mobile-badges a img[src^="badge-tabulae"] { width: 128px; }
-  .mobile-badges a img[src^="badge-contactus"] { width: 150px; }
+  .mobile-badges a img[src^="badge-audio"] { width: 112.1px; }
+  .mobile-badges a img[src^="badge-video"] { width: 113.8px; }
+  .mobile-badges a img[src^="badge-codex"] { width: 136.4px; }
+  .mobile-badges a img[src^="badge-argumentum"] { width: 210.6px; }
+  .mobile-badges a img[src^="badge-agenda"] { width: 147.2px; }
+  .mobile-badges a img[src^="badge-contact"] { width: 172.4px; }
+  .mobile-badges a img[src^="badge-imagines"] { width: 207px; }
+  .mobile-badges a img[src^="badge-propositum"] { width: 224px; }
+  .mobile-badges a img[src^="badge-tabulae"] { width: 181.8px; }
+  .mobile-badges a img[src^="badge-contactus"] { width: 235.8px; }
   .mobile-badges a:hover, .mobile-badges a:focus-visible { opacity: .7; }
 }
 
@@ -1367,7 +1368,7 @@ html:has(.newhome-stage) { background: #000; }
   .home-label-imagines { left: 20.5%; }
   .home-label-imagines { top: calc(50% + 59.8vw + .1rem); }
   .home-label-musica { left: 79.5%; top: calc(50% + 59.8vw + .1rem); }
-  .home-label img { display: block; width: 30vw; height: auto; }
+  .home-label img { display: block; width: 33vw; height: auto; }
   .home-label-imagines img { width: 36vw; }
 }
 /* CONTACT(US) (nouveau lettrage, plus allongé) : même largeur que
