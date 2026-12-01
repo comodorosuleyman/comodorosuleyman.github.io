@@ -1390,3 +1390,11 @@ nav.menu a img[src^="titre-contactus"] { height: 33px; }
   nav.menu a.menu-fork { margin-right: 0; }
   nav.menu a.menu-fork + a.menu-fork { margin-left: -.2rem; }
 }
+/* petits téléphones : bandeaux avec bifurcation resserrés pour tenir sur
+   une ligne (demande explicite). */
+@media (max-width: 440px) {
+  nav.menu:has(.menu-fork) { gap: .25rem; padding-left: .4rem; padding-right: .4rem; }
+  nav.menu:has(.menu-fork) a[href^="index"]:not(.menu-fork) img { height: 32px; }
+  nav.menu:has(.menu-fork) a.menu-fork img { height: 32px; }
+  nav.menu:has(.menu-fork) a img[src^="titre-propositum"], nav.menu:has(.menu-fork) a img[src^="titre-tabulae"] { height: 22px; }
+}
