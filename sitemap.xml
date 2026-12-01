@@ -305,6 +305,38 @@
   <url>
     <loc>https://comodorosuleyman.com/propositum.html</loc>
     <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comodorosuleyman.com/propositum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://comodorosuleyman.com/propositum-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://comodorosuleyman.com/propositum-es.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://comodorosuleyman.com/propositum-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comodorosuleyman.com/propositum.html"/>
+  </url>
+  <url>
+    <loc>https://comodorosuleyman.com/propositum-fr.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comodorosuleyman.com/propositum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://comodorosuleyman.com/propositum-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://comodorosuleyman.com/propositum-es.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://comodorosuleyman.com/propositum-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comodorosuleyman.com/propositum.html"/>
+  </url>
+  <url>
+    <loc>https://comodorosuleyman.com/propositum-es.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comodorosuleyman.com/propositum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://comodorosuleyman.com/propositum-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://comodorosuleyman.com/propositum-es.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://comodorosuleyman.com/propositum-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comodorosuleyman.com/propositum.html"/>
+  </url>
+  <url>
+    <loc>https://comodorosuleyman.com/propositum-ro.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://comodorosuleyman.com/propositum.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://comodorosuleyman.com/propositum-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://comodorosuleyman.com/propositum-es.html"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://comodorosuleyman.com/propositum-ro.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://comodorosuleyman.com/propositum.html"/>
   </url>
   <url>
     <loc>https://comodorosuleyman.com/galerie.html</loc>

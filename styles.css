@@ -1235,7 +1235,7 @@ html:has(.newhome-stage) { background: #000; }
 .propositum-page { max-width: 1000px; margin-top: 4rem; }
 .propositum-page img.propositum-text { width: 100%; }
 @media (max-width: 640px) {
-  .propositum-page { margin-top: 2rem; }
+  .propositum-page { margin-top: 3.4rem; }
 }
 /* pages sans frise (Propositum, Argumentum) : le renvoi se place en bas
    à droite, sous le contenu, au lieu d'être en absolu dans .frame-page.
