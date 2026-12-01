@@ -1309,9 +1309,14 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
   .concert-photos-grid { columns: 2; column-gap: .7rem; }
 }
-/* sculpture de Gilles Chaumont (dessin au trait) glissée dans le texte manuscrit de Propositum,
-   juste après la phrase qui le mentionne. */
-.propositum-chaumont { display: block; width: 48px; height: auto; margin: .8rem auto; }
+/* sculpture de Gilles Chaumont, sous le mot « TOTAL » du texte manuscrit
+   (demande explicite), dans le blanc laissé par les lignes plus courtes ;
+   positions en % mesurées sur les images, la suite du texte (-b) est
+   décalée d'autant (marge en % de la largeur, donc proportionnelle). */
+.propositum-a { position: relative; }
+.propositum-chaumont { position: absolute; left: 64.71%; top: 89%; width: 4.8%; height: auto; transform: translateX(-50%); }
+.propositum-text-b { margin-top: 11.1%; }
 @media (max-width: 640px) {
-  .propositum-chaumont { width: 36px; margin: .5rem auto; }
+  .propositum-chaumont { left: 74.96%; top: 79.76%; width: 10%; }
+  .propositum-text-b { margin-top: 10.5%; }
 }
