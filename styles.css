@@ -1309,9 +1309,9 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
   .concert-photos-grid { columns: 2; column-gap: .7rem; }
 }
-/* dessin de Gilles Chaumont glissé dans le texte manuscrit de Propositum,
+/* sculpture de Gilles Chaumont (dessin au trait) glissée dans le texte manuscrit de Propositum,
    juste après la phrase qui le mentionne. */
-.propositum-chaumont { display: block; width: 130px; height: auto; margin: 1.2rem auto; }
+.propositum-chaumont { display: block; width: 48px; height: auto; margin: .8rem auto; }
 @media (max-width: 640px) {
-  .propositum-chaumont { width: 90px; margin: .8rem auto; }
+  .propositum-chaumont { width: 36px; margin: .5rem auto; }
 }
