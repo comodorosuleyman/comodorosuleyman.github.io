@@ -1263,3 +1263,12 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-covers a { width: calc((100% - 1.2rem) / 3); max-width: 112px; }
   .propositum-covers a img { width: 100%; max-width: none; }
 }
+/* mobile : le contenu de Propositum (texte manuscrit recomposé + pochettes
+   Los Gusanos) s'affiche en haut de la galerie Imagines, avant la frise
+   des dessins (demande explicite). Absent sur desktop, où Propositum a
+   sa propre page. */
+.galerie-propositum { display: none; }
+@media (max-width: 640px) {
+  .galerie-propositum { display: block; padding: 2rem 1rem 1rem; text-align: center; }
+  .galerie-propositum-text { display: block; width: 100%; height: auto; }
+}
