@@ -1244,9 +1244,9 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-page .cross-nav { position: static; width: 150px; margin: 3rem 0 0 auto; }
 }
 /* pochettes réalisées pour Los Gusanos, à la suite du texte manuscrit :
-   une rangée de 5 sur desktop, grille de 3 sur mobile. Vignettes de
+   une rangée de 6 sur desktop, 2 rangées de 3 sur mobile. Vignettes de
    225px (sources fournies à cette taille). */
-.propositum-covers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1rem; margin: 3rem 0 0; }
+.propositum-covers { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin: 3rem 0 0; }
 .propositum-covers img { display: block; width: 100%; height: auto; aspect-ratio: 1; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
 @media (max-width: 640px) {
   .propositum-covers { grid-template-columns: repeat(3, 1fr); gap: .6rem; margin-top: 2rem; }
