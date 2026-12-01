@@ -1277,6 +1277,6 @@ html:has(.newhome-stage) { background: #000; }
 }
 /* liens vers les musiciens et groupes cités dans la biographie
    (Argumentum) : discrets, dans le fil du texte - même police, rouge du
-   site, soulignement fin. */
-.bio-link { color: var(--rouge); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; transition: color .15s ease; }
+   site, sans soulignement (demande explicite), noir au survol. */
+.bio-link { color: var(--rouge); text-decoration: none; transition: color .15s ease; }
 .bio-link:hover, .bio-link:focus-visible { color: #000; }
