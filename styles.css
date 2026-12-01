@@ -1209,15 +1209,15 @@ html:has(.newhome-stage) { background: #000; }
 
 /* renvoi croisé (desktop uniquement) : souris rouge tournée vers la droite
    + plume (pages musique -> galerie Imagines) ou diapason (galerie ->
-   index musique), en bas à droite à l'intérieur de la frise. Positionné
+   index musique), relevés à 45° (pointe vers le haut-droite), en bas à droite à l'intérieur de la frise. Positionné
    en absolu dans .frame-page (hors de .frame-content : aucun effet sur
    la règle "pas de scroll dans la frise"), en % du cadre pour suivre sa
    taille. */
 .cross-nav { display: none; }
 @media (min-width: 641px) {
-  .cross-nav { position: absolute; z-index: 2; right: 12.5%; bottom: 12%; width: 15%; display: flex; align-items: center; gap: 6%; text-decoration: none; transition: opacity .15s ease; }
+  .cross-nav { position: absolute; z-index: 2; right: 12.5%; bottom: 12%; width: 11%; display: flex; align-items: flex-end; gap: 6%; text-decoration: none; transition: opacity .15s ease; }
   .cross-nav img { display: block; height: auto; }
-  .cross-nav-arrow { width: 15%; flex-shrink: 0; }
+  .cross-nav-arrow { width: 20%; flex-shrink: 0; }
   .cross-nav-icon { flex: 1; min-width: 0; width: 100%; }
   .cross-nav:hover, .cross-nav:focus-visible { opacity: .6; }
   /* contact : "Mentions légales" passe en bas à gauche sur desktop pour
