@@ -1280,3 +1280,9 @@ html:has(.newhome-stage) { background: #000; }
    site, sans soulignement (demande explicite), noir au survol. */
 .bio-link { color: var(--rouge); text-decoration: none; transition: color .15s ease; }
 .bio-link:hover, .bio-link:focus-visible { color: #000; }
+/* Mentions légales : retour à l'index avec le lettrage « Back to Index »
+   du bandeau (index-word.png), au lieu d'un lien texte. */
+.legal-back { margin-bottom: 1.5rem; }
+.legal-back a { display: inline-block; transition: opacity .2s ease; }
+.legal-back img { display: block; height: 70px; width: auto; }
+.legal-back a:hover, .legal-back a:focus-visible { opacity: .6; }
