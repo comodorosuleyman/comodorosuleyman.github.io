@@ -1332,6 +1332,7 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
   .propositum-b-mobile { display: block; }
   .propositum-chaumont { left: 74.96%; top: 79.76%; width: 10%; transform: translateX(-50%); }
-  .propositum-chaumont-caption { width: 26vw; margin-left: -8vw; font-size: .6rem; text-align: center; }
-  .propositum-text-b { margin-top: calc(10.5% + 1.8rem); }
+  /* mobile : mention à côté de la sculpture (à droite), pas dessous. */
+  .propositum-chaumont-caption { position: absolute; left: calc(100% + 5px); bottom: 12%; width: 17vw; margin: 0; font-size: .58rem; text-align: left; }
+  .propositum-text-b { margin-top: 10.5%; }
 }
