@@ -1237,11 +1237,15 @@ html:has(.newhome-stage) { background: #000; }
 @media (max-width: 640px) {
   .propositum-page { margin-top: 2rem; }
 }
-/* Propositum n'a pas de frise : le renvoi diapason (-> index musique) se
-   place en bas à droite, sous le texte, au lieu d'être en absolu dans
-   .frame-page. Desktop uniquement, comme ailleurs. */
+/* pages sans frise (Propositum, Argumentum) : le renvoi se place en bas
+   à droite, sous le contenu, au lieu d'être en absolu dans .frame-page.
+   Index musique (fond sombre, scène plein écran) : versions blanches,
+   fixé en bas à droite, en miroir de .index-back. Desktop uniquement. */
 @media (min-width: 641px) {
-  .propositum-page .cross-nav { position: static; width: 150px; margin: 3rem 0 0 auto; }
+  .cross-nav.cross-nav-inline { position: static; width: 150px; margin: 3rem 0 0 auto; }
+  /* tient dans la marge noire à droite du dessin (même calcul que .scene),
+     sans jamais empiéter dessus. */
+  .cross-nav.cross-nav-fixed { position: fixed; z-index: 5; bottom: 2rem; right: .5rem; width: min(150px, calc((100vw - min(100vw - 208px, 100dvh * 2296 / 1623)) / 2 - 1rem)); }
 }
 /* pochettes réalisées pour Los Gusanos, à la suite du texte manuscrit :
    2 rangées de 4 sur desktop, 3 + 3 + 2 (calées à gauche) sur mobile. Sources de
