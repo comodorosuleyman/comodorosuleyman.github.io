@@ -1318,14 +1318,20 @@ html:has(.newhome-stage) { background: #000; }
    marge droite, à hauteur de la ligne « Gilles Chaumont » (demande
    explicite). Sous 1200px, le texte se resserre pour laisser la marge. */
 .propositum-b-mobile { display: none; }
-.propositum-chaumont { position: absolute; left: calc(100% + 1.5rem); top: calc(50.5% - 68px); width: 48px; height: auto; }
+.propositum-chaumont { position: absolute; left: calc(100% + 1.5rem); top: calc(50.5% - 68px); width: 48px; }
+.propositum-chaumont img { display: block; width: 100%; height: auto; }
+/* mention de l'auteur, sous la sculpture (demande explicite) */
+.propositum-chaumont-caption { display: block; width: 90px; margin-top: .35rem; font-family: Georgia, serif; font-style: italic; font-size: .7rem; line-height: 1.25; color: #555; text-align: left; }
 @media (min-width: 641px) and (max-width: 1199px) {
-  .propositum-page .manuscript-wrap { margin-right: 80px; }
+  .propositum-page .manuscript-wrap { margin-right: 96px; }
+  .propositum-chaumont { left: calc(100% + 1rem); }
+  .propositum-chaumont-caption { width: 66px; font-size: .62rem; }
 }
 /* mobile (et texte déplié d'Imagines) : texte en deux parties, sculpture
    sous « TOTAL », dans le blanc laissé par les lignes plus courtes. */
 @media (max-width: 640px) {
   .propositum-b-mobile { display: block; }
   .propositum-chaumont { left: 74.96%; top: 79.76%; width: 10%; transform: translateX(-50%); }
-  .propositum-text-b { margin-top: 10.5%; }
+  .propositum-chaumont-caption { width: 26vw; margin-left: -8vw; font-size: .6rem; text-align: center; }
+  .propositum-text-b { margin-top: calc(10.5% + 1.8rem); }
 }
