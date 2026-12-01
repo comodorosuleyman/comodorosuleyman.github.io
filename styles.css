@@ -1382,7 +1382,10 @@ nav.menu a img[src^="titre-contactus"] { height: 33px; }
 /* page Comodoro (mobile) : à droite du Back to Index, la bifurcation -
    plume (index dessins) et diapason (index musique), comme sur l'accueil. */
 @media (max-width: 640px) {
-  nav.menu a.menu-fork img { height: 46px; width: auto; }
+  nav.menu a.menu-fork img { height: 38px; width: auto; }
+  nav.menu a.menu-fork { flex-shrink: 0; }
+  /* bandeaux dessins : cartouches un peu plus petits pour tenir sur une ligne avec la bifurcation */
+  nav.menu a img[src^="titre-propositum"], nav.menu a img[src^="titre-tabulae"] { height: 26px; }
   nav.menu a#back-index { margin-right: auto; }
   nav.menu a.menu-fork { margin-right: 0; }
   nav.menu a.menu-fork + a.menu-fork { margin-left: -.2rem; }
