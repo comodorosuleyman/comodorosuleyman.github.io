@@ -1301,8 +1301,9 @@ html:has(.newhome-stage) { background: #000; }
    titre de section, demande explicite) - noir et blanc légèrement jauni, même
    courbe de patine que les dessins, atténuée), en colonnes qui gardent
    le format de chaque photo : 4 sur desktop, 2 sur mobile. */
-.concert-photos { margin: 2rem 0 0; text-align: left; }
-.concert-photos-grid { columns: 4; column-gap: 1rem; }
+.concert-photos { margin: 1.4rem 0 0; text-align: left; }
+/* dans la biographie (colonne de gauche) : 2 colonnes de photos. */
+.concert-photos-grid { columns: 2; column-gap: 1rem; }
 .concert-photos figure { margin: 0 0 1rem; break-inside: avoid; }
 .concert-photos img { display: block; width: 100%; height: auto; }
 .concert-photos figcaption { margin-top: .35rem; font-size: .82rem; font-style: italic; color: #555; line-height: 1.35; }
