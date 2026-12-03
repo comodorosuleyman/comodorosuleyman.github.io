@@ -1403,3 +1403,11 @@ nav.menu a img[src^="titre-contactus"] { height: 33px; }
 @media (max-width: 640px) {
   .mobile-badges a img, .mobile-back img, .mobile-title-img { filter: sepia(.55) saturate(1.3) brightness(.96); }
 }
+/* mentions légales (mobile) : bifurcation vers l'autre partie à côté du
+   retour à l'index (comme sur les autres pages secondaires). */
+.legal-back a.legal-fork { display: none; }
+@media (max-width: 640px) {
+  .legal-back { display: flex; align-items: center; justify-content: flex-end; gap: .8rem; }
+  .legal-back a.legal-fork { display: block; }
+  .legal-fork img { display: block; height: 46px; width: auto; }
+}
