@@ -1436,3 +1436,10 @@ a.menu-fork, a.legal-fork { align-items: flex-end; gap: 3px; }
 .copy-email.is-copied .copied-icon { display: block; }
 body.contact-page .email-line { font-size: min(1.6rem, 4.8cqw); }
 body.contact-page .email-line .social-link { font-size: inherit; }
+
+/* Contact : Hermès dessiné directement sur la page (comme les dessins de Codex et Vidéo), sans cadre ni ombre */
+.contact-art.contact-hermes { border: 0; box-shadow: none; mix-blend-mode: multiply; max-width: min(560px, 100%); transform: translate(-12%, -8%); }
+@media (max-width: 640px) {
+  /* Hermès est presque carré : on le borne aussi en largeur pour qu'il reste dans la frise */
+  body.contact-page .contact-art.contact-hermes { max-width: 78%; max-height: min(78cqw, calc(139cqw - 98px)); }
+}
