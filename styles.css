@@ -1411,3 +1411,13 @@ nav.menu a img[src^="titre-contactus"] { height: 33px; }
   .legal-back a.legal-fork { display: block; }
   .legal-fork img { display: block; height: 46px; width: auto; }
 }
+/* bifurcation mobile : souris noire orientée vers la droite devant la
+   plume / le diapason, comme le renvoi croisé de la version ordinateur. */
+a.menu-fork, a.legal-fork { align-items: flex-end; gap: 3px; }
+@media (max-width: 640px) {
+  nav.menu a.menu-fork { display: flex; }
+  /* pages musique : la souris + plume passe à la ligne, calée à droite */
+  nav.menu:has(a[href^="video"], a[href^="audio"]) a.menu-fork { margin-left: auto; }
+  .legal-back a.legal-fork { display: flex; }
+  nav.menu a.menu-fork img.fork-arrow, .legal-back a.legal-fork img.fork-arrow { height: auto; width: 22px; margin-bottom: 2px; }
+}
