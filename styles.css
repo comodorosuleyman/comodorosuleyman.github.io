@@ -183,8 +183,8 @@ nav.menu a:hover, nav.menu a:focus-visible { opacity: .6; }
 /* le cartouche : bande vide entre les deux filets ornés en haut du cadre */
 .frame-title { position: absolute; left: 3.58%; top: 4.68%; width: 88.65%; height: 5.26%; display: flex; align-items: center; justify-content: center; }
 .frame-title img { max-width: 100%; max-height: 100%; object-fit: contain; }
-/* galerie : titre TABULAE sur mobile seulement (<picture>), sans que
-   l'enveloppe <picture> casse le dimensionnement de l'image. */
+/* titre de frise dans un <picture> : l'enveloppe ne doit pas casser le
+   dimensionnement de l'image. */
 .frame-title picture { display: contents; }
 /* scrollbar-gutter:stable both-edges - quand le contenu dépasse en hauteur
    (fréquent sur téléphone) et qu'une scrollbar verticale apparaît, elle
@@ -1345,6 +1345,17 @@ html:has(.newhome-stage) { background: #000; }
   /* mobile : mention à côté de la sculpture (à gauche), pas dessous. */
   .propositum-chaumont-caption { position: absolute; left: auto; right: calc(100% + 6px); bottom: 0; width: 21vw; margin: 0; font-size: min(.58rem, 2.5vw); text-align: right; }
   .propositum-text-b { margin-top: 7%; }
+}
+/* Imagines (3 pages) : même structure sur desktop et mobile - les dessins
+   dans la frise d'abord. Le lien vers Propositum est le nom « Comodoro
+   Süleyman » en rouge (lettrage de l'accueil), qui s'éclaire au survol :
+   desktop, en bas à gauche dans la frise (miroir du renvoi diapason) ;
+   mobile, dans le bandeau du bas (Index + Propositum). */
+.propositum-link { display: none; }
+@media (min-width: 641px) {
+  .propositum-link { display: block; position: absolute; z-index: 2; left: 12.5%; bottom: 13.2%; width: 15%; transition: opacity .15s ease; }
+  .propositum-link:hover, .propositum-link:focus-visible { opacity: .6; }
+  .propositum-link img { display: block; width: 100%; height: auto; }
 }
 /* ===== structure mobile (demande explicite) : Home = plume + diapason
    (dessin de l'ordinateur recadré sur les deux objets et la bestiole) ;
