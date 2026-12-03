@@ -1398,3 +1398,8 @@ nav.menu a img[src^="titre-contactus"] { height: 33px; }
   nav.menu:has(.menu-fork) a.menu-fork img { height: 32px; }
   nav.menu:has(.menu-fork) a img[src^="titre-propositum"], nav.menu:has(.menu-fork) a img[src^="titre-tabulae"] { height: 22px; }
 }
+/* index mobiles : les blancs (souris BACK, panneaux, titre) légèrement
+   jaunis, comme le papier des dessins (demande explicite). */
+@media (max-width: 640px) {
+  .mobile-badges a img, .mobile-back img, .mobile-title-img { filter: sepia(.55) saturate(1.3) brightness(.96); }
+}
