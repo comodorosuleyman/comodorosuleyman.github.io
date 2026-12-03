@@ -1306,7 +1306,7 @@ html:has(.newhome-stage) { background: #000; }
    marge droite, à hauteur de la ligne « Gilles Chaumont » (demande
    explicite). Sous 1200px, le texte se resserre pour laisser la marge. */
 .propositum-b-mobile { display: none; }
-.propositum-chaumont { position: absolute; left: calc(100% + 1.5rem); top: calc(50.5% - 68px); width: 48px; }
+.propositum-chaumont { position: absolute; left: calc(100% + 1.5rem); top: calc(41% - 68px); width: 48px; }
 .propositum-chaumont img { display: block; width: 100%; height: auto; }
 /* mention de l'auteur, sous la sculpture (demande explicite) */
 .propositum-chaumont-caption { display: block; width: 90px; margin-top: .35rem; font-family: Georgia, serif; font-style: italic; font-size: .7rem; line-height: 1.25; color: #555; text-align: left; }
@@ -1319,10 +1319,10 @@ html:has(.newhome-stage) { background: #000; }
    sous « TOTAL », dans le blanc laissé par les lignes plus courtes. */
 @media (max-width: 640px) {
   .propositum-b-mobile { display: block; }
-  .propositum-chaumont { left: 74.96%; top: 79.76%; width: 10%; transform: translateX(-50%); }
+  .propositum-chaumont { left: 34%; top: 94%; width: 8.5%; transform: translateX(-50%); }
   /* mobile : mention à côté de la sculpture (à droite), pas dessous. */
   .propositum-chaumont-caption { position: absolute; left: calc(100% + 5px); bottom: 12%; width: 17vw; margin: 0; font-size: .58rem; text-align: left; }
-  .propositum-text-b { margin-top: 10.5%; }
+  .propositum-text-b { margin-top: 21%; }
 }
 /* ===== structure mobile (demande explicite) : Home = plume + diapason
    (dessin de l'ordinateur recadré sur les deux objets et la bestiole) ;
