@@ -1443,3 +1443,9 @@ body.contact-page .email-line .social-link { font-size: inherit; }
   /* Hermès est presque carré : on le borne aussi en largeur pour qu'il reste dans la frise */
   body.contact-page .contact-art.contact-hermes { max-width: 78%; max-height: min(78cqw, calc(139cqw - 98px)); }
 }
+@media (min-width: 1025px) {
+  /* Contact desktop : liens un peu plus bas, Hermès remonté juste sous les liens
+     (pas sur tablette, où le cadre est trop court pour ces marges) */
+  body.contact-page .frame-content-top { padding-top: 4.5rem; }
+  .contact-art.contact-hermes { margin: 4rem 0 auto; }
+}
