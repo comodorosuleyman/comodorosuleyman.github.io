@@ -1421,3 +1421,18 @@ a.menu-fork, a.legal-fork { align-items: flex-end; gap: 3px; }
   .legal-back a.legal-fork { display: flex; }
   nav.menu a.menu-fork img.fork-arrow, .legal-back a.legal-fork img.fork-arrow { height: auto; width: 22px; margin-bottom: 2px; }
 }
+/* page contact : bouton « copier l'adresse » collé à l'e-mail (pour ceux
+   dont la messagerie ne s'ouvre pas au clic). Taille relative au texte. */
+.email-line { display: inline-flex; align-items: center; gap: .35em; }
+.copy-email { display: inline-flex; align-items: center; justify-content: center; padding: .15em; border: 0; background: none; color: var(--rouge); font-size: inherit; line-height: 1; border-radius: 4px; transition: color .15s ease, background .15s ease; }
+.copy-email:hover, .copy-email:focus-visible { color: #000; background: rgba(0,0,0,.06); }
+.copy-email svg { display: block; width: .95em; height: .95em; }
+/* zone de toucher élargie (au moins ~40px) sans grossir l'icône */
+.copy-email { position: relative; }
+.copy-email::after { content: ""; position: absolute; inset: -12px -2px -12px -6px; }
+@media (max-width: 640px) { .copy-email svg { width: 1.15em; height: 1.15em; } }
+.copy-email .copied-icon { display: none; }
+.copy-email.is-copied .copy-icon { display: none; }
+.copy-email.is-copied .copied-icon { display: block; }
+body.contact-page .email-line { font-size: min(1.6rem, 4.8cqw); }
+body.contact-page .email-line .social-link { font-size: inherit; }
