@@ -1449,3 +1449,16 @@ body.contact-page .email-line .social-link { font-size: inherit; }
   body.contact-page .frame-content-top { padding-top: 4.5rem; }
   .contact-art.contact-hermes { margin: 4rem 0 auto; }
 }
+/* mobile, pages à frise : le cadre est centré verticalement entre le haut
+   de l'écran et le bandeau (demande explicite : il restait collé en haut
+   sur les grands téléphones). Le bandeau passe de fixed à sticky, dans le
+   flux : sa hauteur réelle (1, 2 ou 3 lignes selon la page) compte dans le
+   centrage, et il reste collé en bas de l'écran comme avant. Les deux
+   marges auto (au-dessus du cadre, au-dessus du bandeau) se partagent le
+   blanc : le cadre et ce qui le suit (souris des galeries, crédits audio)
+   restent groupés. */
+@media (max-width: 640px) {
+  body:has(> .frame-page):has(> nav.menu) { display: flex; flex-direction: column; min-height: 100dvh; box-sizing: border-box; padding-top: 2.5rem; padding-bottom: 0; }
+  body:has(> .frame-page) > .frame-page { margin: auto auto 1rem; flex-shrink: 0; }
+  body:has(> .frame-page) > nav.menu { position: sticky; margin-top: auto; }
+}
