@@ -1462,3 +1462,10 @@ body.contact-page .email-line .social-link { font-size: inherit; }
   body:has(> .frame-page) > .frame-page { margin: auto auto 1rem; flex-shrink: 0; }
   body:has(> .frame-page) > nav.menu { position: sticky; margin-top: auto; }
 }
+/* Argumentum : pied de page sur une seule ligne - signature en bas à
+   gauche, renvoi plume à droite (demande explicite : moins d'espace vide). */
+.argumentum-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-top: 1.5rem; }
+.argumentum-foot .press-byline { text-align: left; margin: 0; }
+@media (min-width: 641px) {
+  .argumentum-foot .cross-nav.cross-nav-inline { margin: 0; flex-shrink: 0; }
+}
