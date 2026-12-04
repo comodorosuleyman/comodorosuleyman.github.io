@@ -1437,17 +1437,18 @@ a.menu-fork, a.legal-fork { align-items: flex-end; gap: 3px; }
 body.contact-page .email-line { font-size: min(1.6rem, 4.8cqw); }
 body.contact-page .email-line .social-link { font-size: inherit; }
 
-/* Contact : Hermès dessiné directement sur la page (comme les dessins de Codex et Vidéo), sans cadre ni ombre */
-.contact-art.contact-hermes { border: 0; box-shadow: none; mix-blend-mode: multiply; max-width: min(560px, 100%); transform: translate(-12%, -8%); }
+/* Contact : Hermès dessiné directement sur la page (comme les dessins de Codex et Vidéo), sans cadre ni ombre.
+   Il descend en bas à gauche du cadre (demande explicite : laisser respirer les liens en haut). */
+.contact-art.contact-hermes { border: 0; box-shadow: none; mix-blend-mode: multiply; max-width: min(520px, 100%); align-self: flex-start; margin: auto 0 0; transform: translate(-10%, 4%); }
 @media (max-width: 640px) {
   /* Hermès est presque carré : on le borne aussi en largeur pour qu'il reste dans la frise */
-  body.contact-page .contact-art.contact-hermes { max-width: 78%; max-height: min(78cqw, calc(139cqw - 98px)); }
+  body.contact-page .contact-art.contact-hermes { max-width: 70%; max-height: min(70cqw, calc(139cqw - 98px)); transform: translate(-6%, 2%); }
 }
 @media (min-width: 1025px) {
-  /* Contact desktop : liens un peu plus bas, Hermès remonté juste sous les liens
-     (pas sur tablette, où le cadre est trop court pour ces marges) */
+  /* Contact desktop : liens un peu plus bas ; "Mentions légales" centré sous
+     Hermès, qui occupe désormais le coin bas-gauche */
   body.contact-page .frame-content-top { padding-top: 4.5rem; }
-  .contact-art.contact-hermes { margin: 4rem 0 auto; }
+  body.contact-page .frame-content .legal-link { align-self: center; margin-top: -1.2rem; }
 }
 /* mobile, pages à frise : le cadre est centré verticalement entre le haut
    de l'écran et le bandeau (demande explicite : il restait collé en haut
