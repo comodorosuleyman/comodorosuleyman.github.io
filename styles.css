@@ -1445,8 +1445,10 @@ body.contact-page .email-line .social-link { font-size: inherit; }
   body.contact-page .contact-art.contact-hermes { max-width: 70%; max-height: min(70cqw, calc(139cqw - 98px)); }
 }
 @media (min-width: 1025px) {
-  /* Contact desktop : liens un peu plus bas */
+  /* Contact desktop : liens un peu plus bas, Hermès agrandi (borné en
+     hauteur pour rester dans la frise) */
   body.contact-page .frame-content-top { padding-top: 4.5rem; }
+  body.contact-page .contact-art.contact-hermes { width: auto; height: auto; max-width: min(820px, 72%); max-height: 62%; }
 }
 /* Contact : "Mentions légales" juste sous Hermès, à gauche (toutes tailles) ;
    Hermès remonte d'autant pour lui laisser la place. */
