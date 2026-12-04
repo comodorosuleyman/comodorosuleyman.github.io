@@ -1,6 +1,10 @@
 (function () {
   function initLightbox() {
-    var imgs = document.querySelectorAll('img[alt^="Drawing:"]:not(.no-lightbox), img[alt^="Painting:"]:not(.no-lightbox), .manuscript-face-hit:not(.no-lightbox)');
+    // dessins et peintures repérés par le début de leur texte alt, dans les 4 langues
+    var prefixes = ['Drawing:', 'Painting:', 'Dessin :', 'Peinture :', 'Dibujo:', 'Pintura:', 'Desen:', 'Pictură:'];
+    var sel = prefixes.map(function (p) { return 'img[alt^="' + p + '"]:not(.no-lightbox)'; });
+    sel.push('.manuscript-face-hit:not(.no-lightbox)');
+    var imgs = document.querySelectorAll(sel.join(', '));
     if (!imgs.length) return;
 
     var overlay = document.createElement('div');
