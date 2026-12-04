@@ -1469,3 +1469,8 @@ body.contact-page .email-line .social-link { font-size: inherit; }
 @media (min-width: 641px) {
   .argumentum-foot .cross-nav.cross-nav-inline { margin: 0; flex-shrink: 0; }
 }
+/* galeries (mobile) : avec Contact(us) dans le bandeau, la bifurcation passe
+   à la ligne sur les téléphones moyens - elle reste calée à droite. */
+@media (max-width: 640px) {
+  body.galerie-page nav.menu a.menu-fork { margin-left: auto; }
+}
