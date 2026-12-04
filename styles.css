@@ -1484,10 +1484,10 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
   body.comodoro-page:not(.galerie-page) .frame-content { justify-content: center; }
   body.comodoro-page .comodoro-art:first-of-type { max-width: min(72%, 560px); max-height: 52vw; }
   body.comodoro-page .frame-content p { margin-top: 1.4rem; }
-  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: min(22vw, 330px); }
+  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: min(36vw, 540px); }
 }
 @media (max-width: 640px) {
-  body.comodoro-page .comodoro-art:first-of-type { max-width: 84%; max-height: 62%; }
+  body.comodoro-page .comodoro-art:first-of-type { max-width: 84%; max-height: 58%; }
   body.comodoro-page:not(.galerie-page) .frame-content p { margin-top: auto; }
-  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 21%; }
+  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 27%; }
 }
