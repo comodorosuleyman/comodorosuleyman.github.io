@@ -1439,10 +1439,10 @@ body.contact-page .email-line .social-link { font-size: inherit; }
 
 /* Contact : Hermès dessiné directement sur la page (comme les dessins de Codex et Vidéo), sans cadre ni ombre.
    Il descend en bas à gauche du cadre (demande explicite : laisser respirer les liens en haut). */
-.contact-art.contact-hermes { border: 0; box-shadow: none; mix-blend-mode: multiply; max-width: min(520px, 100%); align-self: flex-start; margin: auto 0 0; transform: translate(-10%, 4%); }
+.contact-art.contact-hermes { border: 0; box-shadow: none; mix-blend-mode: multiply; max-width: min(520px, 100%); align-self: flex-start; margin: auto 0 0; transform: none; }
 @media (max-width: 640px) {
   /* Hermès est presque carré : on le borne aussi en largeur pour qu'il reste dans la frise */
-  body.contact-page .contact-art.contact-hermes { max-width: 70%; max-height: min(70cqw, calc(139cqw - 98px)); transform: translate(-6%, 2%); }
+  body.contact-page .contact-art.contact-hermes { max-width: 70%; max-height: min(70cqw, calc(139cqw - 98px)); }
 }
 @media (min-width: 1025px) {
   /* Contact desktop : liens un peu plus bas ; "Mentions légales" centré sous
