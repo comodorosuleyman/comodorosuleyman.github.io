@@ -1445,11 +1445,12 @@ body.contact-page .email-line .social-link { font-size: inherit; }
   body.contact-page .contact-art.contact-hermes { max-width: 70%; max-height: min(70cqw, calc(139cqw - 98px)); }
 }
 @media (min-width: 1025px) {
-  /* Contact desktop : liens un peu plus bas ; "Mentions légales" centré sous
-     Hermès, qui occupe désormais le coin bas-gauche */
+  /* Contact desktop : liens un peu plus bas */
   body.contact-page .frame-content-top { padding-top: 4.5rem; }
-  body.contact-page .frame-content .legal-link { align-self: center; margin-top: -1.2rem; }
 }
+/* Contact : "Mentions légales" juste sous Hermès, à gauche (toutes tailles) ;
+   Hermès remonte d'autant pour lui laisser la place. */
+body.contact-page .frame-content .legal-link { align-self: flex-start; margin: .2rem 0 .6rem; }
 /* mobile, pages à frise : le cadre est centré verticalement entre le haut
    de l'écran et le bandeau (demande explicite : il restait collé en haut
    sur les grands téléphones). Le bandeau passe de fixed à sticky, dans le
