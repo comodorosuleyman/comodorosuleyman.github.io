@@ -1475,5 +1475,19 @@ body.contact-page .email-line .social-link { font-size: inherit; }
   body.galerie-page nav.menu a.menu-fork { margin-left: auto; }
 }
 /* Comodoro : le second dessin (la goutte) est vectoriel, encre seule,
-   posé directement sur le fond de la page - sans cadre ni ombre. */
+   posé directement sur le fond de la page - sans cadre ni ombre, sans loupe.
+   Le texte se pose juste au-dessus de la goutte et le 1er dessin prend la
+   place libérée (plus grand). */
 .comodoro-art.comodoro-art-ink { border: 0; box-shadow: none; mix-blend-mode: multiply; }
+body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
+@media (min-width: 641px) {
+  body.comodoro-page:not(.galerie-page) .frame-content { justify-content: center; }
+  body.comodoro-page .comodoro-art:first-of-type { max-width: min(72%, 560px); max-height: 52vw; }
+  body.comodoro-page .frame-content p { margin-top: 1.4rem; }
+  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: min(22vw, 330px); }
+}
+@media (max-width: 640px) {
+  body.comodoro-page .comodoro-art:first-of-type { max-width: 84%; max-height: 62%; }
+  body.comodoro-page:not(.galerie-page) .frame-content p { margin-top: auto; }
+  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 21%; }
+}
