@@ -50,7 +50,7 @@ Je parle français : réponds-moi en français.
 - Quand on agrandit un dessin avec la loupe, il doit s'afficher **au maximum en largeur, bord à bord**, sur desktop comme sur mobile, sans scroll horizontal (scroll vertical permis si le dessin est plus haut que l'écran).
 - Deux systèmes : `lightbox.js` (pages contact, comodoro, codex…) et le diaporama de `comodoro-gallery.js` (galeries, la loupe s'active au clic sur l'image).
 - Pour l'agrandissement, utilise une version haute résolution quand elle existe (attribut `data-full`), pour que le dessin ne soit pas flou en pleine largeur. Elle doit avoir **le même effet jauni** que l'image affichée dans la page.
-- Si aucune version haute résolution n'existe, l'attribut `data-lightbox-native` plafonne l'agrandi à la taille réelle de l'image, pour qu'elle ne soit pas floue (cas de `comodoro-art-bottom.jpg`).
+- Si aucune version haute résolution n'existe, l'attribut `data-lightbox-native` plafonne l'agrandi à la taille réelle de l'image, pour qu'elle ne soit pas floue.
 
 ## Effet jauni (patine)
 

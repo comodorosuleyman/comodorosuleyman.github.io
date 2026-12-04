@@ -920,7 +920,7 @@ img.lightbox-trigger, .lightbox-trigger { cursor: url('cursor-zoom-in.png?v=2') 
   cursor: url('cursor-zoom-out.png?v=3') 10 10, zoom-out;
 }
 /* exception (demande explicite) : dessin sans version haute résolution
-   (ex. comodoro-art-bottom.jpg, 900px) - plafonné à sa taille réelle
+   (image sans version haute résolution) - plafonné à sa taille réelle
    pour ne pas être flou, toujours dans la limite de l'écran. */
 .lightbox-img.is-native { width: auto; max-width: 100%; }
 body.lightbox-locked { overflow: hidden; }
@@ -1474,3 +1474,6 @@ body.contact-page .email-line .social-link { font-size: inherit; }
 @media (max-width: 640px) {
   body.galerie-page nav.menu a.menu-fork { margin-left: auto; }
 }
+/* Comodoro : le second dessin (la goutte) est vectoriel, encre seule,
+   posé directement sur le fond de la page - sans cadre ni ombre. */
+.comodoro-art.comodoro-art-ink { border: 0; box-shadow: none; mix-blend-mode: multiply; }
