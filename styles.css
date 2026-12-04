@@ -1319,10 +1319,10 @@ html:has(.newhome-stage) { background: #000; }
    sous « TOTAL », dans le blanc laissé par les lignes plus courtes. */
 @media (max-width: 640px) {
   .propositum-b-mobile { display: block; }
-  .propositum-chaumont { left: 34%; top: 94%; width: 8.5%; transform: translateX(-50%); }
+  .propositum-chaumont { left: 72%; top: 95.5%; width: 8.5%; transform: translateX(-50%); }
   /* mobile : mention à côté de la sculpture (à droite), pas dessous. */
   .propositum-chaumont-caption { position: absolute; left: calc(100% + 5px); bottom: 12%; width: 17vw; margin: 0; font-size: .58rem; text-align: left; }
-  .propositum-text-b { margin-top: 21%; }
+  .propositum-text-b { margin-top: 24%; }
 }
 /* ===== structure mobile (demande explicite) : Home = plume + diapason
    (dessin de l'ordinateur recadré sur les deux objets et la bestiole) ;
