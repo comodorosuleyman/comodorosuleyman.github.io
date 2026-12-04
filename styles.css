@@ -1255,9 +1255,9 @@ html:has(.newhome-stage) { background: #000; }
   .cross-nav.cross-nav-fixed { position: fixed; z-index: 5; bottom: 2rem; right: .5rem; width: min(150px, calc((100vw - min(100vw - 208px, 100dvh * 2296 / 1623)) / 2 - 1rem)); }
 }
 /* pochettes réalisées pour Los Gusanos, à la suite du texte manuscrit :
-   2 rangées de 4 sur desktop, 3 + 3 + 2 (calées à gauche) sur mobile. Sources de
-   225px seulement : largeur plafonnée (150px desktop, 112px mobile) pour
-   ne pas trop les agrandir - à remplacer par les fichiers d'origine. */
+   2 rangées de 4 sur desktop, 3 + 3 + 2 (calées à gauche) sur mobile. Sources
+   450px (tirées des pochettes 1000px de Deezer) : nettes en 2x/3x aux
+   largeurs affichées (150px desktop, 112px mobile). */
 .propositum-covers { display: grid; grid-template-columns: repeat(4, minmax(0, 150px)); justify-content: center; gap: 1rem; margin: 3rem 0 0; }
 .propositum-covers img { display: block; width: 100%; height: auto; aspect-ratio: 1; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
 @media (max-width: 640px) {
