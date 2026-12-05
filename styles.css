@@ -1258,7 +1258,7 @@ html:has(.newhome-stage) { background: #000; }
    2 rangées de 4 sur desktop, 3 + 3 + 2 (calées à gauche) sur mobile. Sources
    450px (tirées des pochettes 1000px de Deezer) : nettes en 2x/3x aux
    largeurs affichées (150px desktop, 112px mobile). */
-.propositum-covers { display: grid; grid-template-columns: repeat(4, minmax(0, 150px)); justify-content: center; gap: 1rem; margin: 3rem 0 0; }
+.propositum-covers { display: grid; grid-template-columns: repeat(3, minmax(0, 180px)); justify-content: center; gap: 1rem; margin: 3rem 0 0; }
 .propositum-covers img { display: block; width: 100%; height: auto; aspect-ratio: 1; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
 @media (max-width: 640px) {
   /* grille de 3 colonnes : la dernière ligne incomplète reste calée à
