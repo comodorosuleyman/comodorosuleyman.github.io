@@ -4,17 +4,17 @@
   "short_name": "Comodoro",
   "start_url": "/",
   "display": "minimal-ui",
-  "background_color": "#f0d5c2",
-  "theme_color": "#f0d5c2",
+  "background_color": "#000000",
+  "theme_color": "#000000",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "icon-192.png?v=2",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icon-512.png",
+      "src": "icon-512.png?v=2",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
