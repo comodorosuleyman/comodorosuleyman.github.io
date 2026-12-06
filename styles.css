@@ -426,6 +426,9 @@ nav.menu a:hover, nav.menu a:focus-visible { opacity: .6; }
 /* boutons play/pause deux fois plus grands (demande explicite), centrés sur la même ligne qu'avant */
 .new-player-play-icon1, .new-player-pause-icon1 { position: absolute; left: 1%; top: 1.9%; width: 15.12%; pointer-events: none; }
 .new-player-play-icon2, .new-player-pause-icon2 { position: absolute; left: 1%; top: 32.9%; width: 15.12%; pointer-events: none; }
+/* pause un peu plus petit que play (x1,65 au lieu de x2), même centre */
+.new-player-pause-icon1 { left: 2.3%; top: 4.7%; width: 12.47%; }
+.new-player-pause-icon2 { left: 2.3%; top: 35.7%; width: 12.47%; }
 .new-player-pause-icon1, .new-player-pause-icon2 { display: none; }
 .new-player.is-playing1 .new-player-play-icon1 { display: none; }
 .new-player.is-playing1 .new-player-pause-icon1 { display: block; }
