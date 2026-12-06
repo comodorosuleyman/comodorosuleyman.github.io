@@ -418,13 +418,14 @@ nav.menu a:hover, nav.menu a:focus-visible { opacity: .6; }
    réduit au début de CHAQUE piste, repeint par-dessus l'espace laissé
    vide dans np-panel.png (zone de l'ancien cadre, effacée). */
 .new-player-playhit1, .new-player-playhit2 {
-  position: absolute; width: 7%; height: 16%;
+  position: absolute; width: 15.2%; height: 28%;
   margin: 0; padding: 0; border: 0; background: none; cursor: url('cursor-hand-24.png?v=2') 11 0, pointer; cursor: -webkit-image-set(url('cursor-hand-24.png?v=2') 1x, url('cursor-hand-48.png?v=2') 2x, url('cursor-hand-72.png?v=2') 3x) 11 0, pointer; cursor: image-set(url('cursor-hand-24.png?v=2') 1x, url('cursor-hand-48.png?v=2') 2x, url('cursor-hand-72.png?v=2') 3x) 11 0, pointer;
 }
-.new-player-playhit1 { left: 2.5%; top: 8.85%; }
-.new-player-playhit2 { left: 2.5%; top: 39.84%; }
-.new-player-play-icon1, .new-player-pause-icon1 { position: absolute; left: 2.5%; top: 8.85%; width: 7.56%; pointer-events: none; }
-.new-player-play-icon2, .new-player-pause-icon2 { position: absolute; left: 2.5%; top: 39.84%; width: 7.56%; pointer-events: none; }
+.new-player-playhit1 { left: 1%; top: 1.9%; }
+.new-player-playhit2 { left: 1%; top: 32.9%; }
+/* boutons play/pause deux fois plus grands (demande explicite), centrés sur la même ligne qu'avant */
+.new-player-play-icon1, .new-player-pause-icon1 { position: absolute; left: 1%; top: 1.9%; width: 15.12%; pointer-events: none; }
+.new-player-play-icon2, .new-player-pause-icon2 { position: absolute; left: 1%; top: 32.9%; width: 15.12%; pointer-events: none; }
 .new-player-pause-icon1, .new-player-pause-icon2 { display: none; }
 .new-player.is-playing1 .new-player-play-icon1 { display: none; }
 .new-player.is-playing1 .new-player-pause-icon1 { display: block; }
