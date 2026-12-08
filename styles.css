@@ -618,10 +618,18 @@ nav.menu a:hover, nav.menu a:focus-visible { opacity: .6; }
    Descendues autant que le noir le permet (demande explicite : trop
    haut) : la 2e est déjà au plus bas (une pointe du dessin juste en
    dessous), seule la 1re descend - décalage vertical désormais inversé. */
-.video-embed { position: absolute; width: 24%; top: 44.6%; }
-.video-embed:nth-child(1) { left: 30.1%; }
-.video-embed:nth-child(2) { left: 55.6%; top: 42.7%; }
-.video-embed-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; box-sizing: border-box; border: 3px solid #000; box-shadow: 0 4px 14px rgba(0,0,0,.25); overflow: hidden; }
+/* "vitrine cassée" (demande explicite) : vidéos ~1.7x plus grandes, vues
+   à travers le trou noir de l'éclaboussure, comme derrière une vitrine
+   brisée - c'est le dessin qui mord sur les vidéos, pas l'inverse.
+   .video-hole est masqué par video-hole.png (le trou noir du dessin,
+   rayons enlevés, rétréci de quelques px pour garder un liseré d'encre),
+   étiré comme le fond (100% 100%) : les bords déchiquetés et les rayons
+   restent visibles par-dessus les coins des vidéos. */
+.video-hole { position: absolute; inset: 0; -webkit-mask: url(video-hole.png?v=1) center / 100% 100% no-repeat; mask: url(video-hole.png?v=1) center / 100% 100% no-repeat; }
+.video-embed { position: absolute; width: 40%; top: 36.5%; }
+.video-embed:nth-child(1) { left: 10%; }
+.video-embed:nth-child(2) { left: 52%; top: 35%; }
+.video-embed-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; box-sizing: border-box; background: #000; overflow: hidden; }
 .video-embed-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 /* façade desktop (video-facade.js) : image de la vidéo + flèche rouge
    YouTube, à la place du lecteur jusqu'au clic - le bouton porte le
