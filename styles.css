@@ -1385,6 +1385,7 @@ html:has(.newhome-stage) { background: #000; }
 @media (min-width: 641px) {
   .scene a.zone[data-glow="glow-tabulae-imagines.png"] { background-image: url(glow-tabulae-imagines.png?v=1); }
   .scene a.zone[data-glow="glow-propositum-imagines.png"] { background-image: url(glow-propositum-imagines.png?v=1); }
+  .scene a.zone[data-glow="glow-langue-imagines.png"] { background-image: url(glow-langue-imagines.png?v=1); }
   .scene a.zone[data-glow="glow-contactus-imagines.png"] { background-image: url(glow-contactus-imagines.png?v=1); }
   .scene a.zone[data-glow="glow-comodoro-imagines.png"] { background-image: url(glow-comodoro-imagines.png?v=1); }
 }
