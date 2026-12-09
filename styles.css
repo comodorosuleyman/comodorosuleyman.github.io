@@ -1351,11 +1351,18 @@ html:has(.newhome-stage) { background: #000; }
    Süleyman » en rouge (lettrage de l'accueil), qui s'éclaire au survol :
    desktop, en bas à gauche dans la frise (miroir du renvoi diapason) ;
    mobile, dans le bandeau du bas (Index + Propositum). */
-.propositum-link { display: none; }
+.propositum-link, .galerie-index-link { display: none; }
 @media (min-width: 641px) {
   .propositum-link { display: block; position: absolute; z-index: 2; left: 12.5%; bottom: 13.2%; width: 15%; transition: opacity .15s ease; }
   .propositum-link:hover, .propositum-link:focus-visible { opacity: .6; }
   .propositum-link img { display: block; width: 100%; height: auto; }
+  /* galeries (desktop) : « Back to Index » (vers l'index dessins) posé
+     juste au-dessus de Propositum. Le décalage vertical vaut la hauteur
+     du cartouche Propositum (15 % × 200/987) rapportée à la sienne
+     (15,3 % × 200/716), soit 71 %, plus un petit espace. */
+  .galerie-index-link { display: block; position: absolute; z-index: 2; left: 12.5%; bottom: 13.2%; width: 15.3%; transform: translateY(calc(-71% - .5rem)); transition: opacity .15s ease; }
+  .galerie-index-link:hover, .galerie-index-link:focus-visible { opacity: .6; }
+  .galerie-index-link img { display: block; width: 100%; height: auto; }
 }
 /* ===== structure mobile (demande explicite) : Home = plume + diapason
    (dessin de l'ordinateur recadré sur les deux objets et la bestiole) ;
