@@ -1352,11 +1352,13 @@ html:has(.newhome-stage) { background: #000; }
      dessin : ils s'allument au survol avec la zone dessinée qui mène au
      même endroit (et inversement). */
   .scene a.scene-panel { position: absolute; display: block; z-index: 1; }
-  .scene a.scene-panel img { display: block; width: 100%; height: auto; transition: filter .2s ease; }
-  .scene a.scene-panel:hover img, .scene a.scene-panel:focus-visible img,
-  .scene:has(a.zone[data-glow="glow-tabulae-imagines.png"]:hover) a.scene-panel[href="galerie.html"] img,
-  .scene:has(a.zone[data-glow="glow-contactus-imagines.png"]:hover) a.scene-panel[href="contact-imagines.html"] img,
-  .scene:has(a.zone[data-group="propositum"]:hover) a.scene-panel[href="propositum.html"] img { filter: brightness(1.35) saturate(1.7); }
+  .scene a.scene-panel img { display: block; width: 100%; height: auto; }
+  /* version allumée (rouge vif, même calcul que les lueurs du dessin) superposée */
+  .scene a.scene-panel img.scene-panel-lit { position: absolute; inset: 0; opacity: 0; transition: opacity .2s ease; }
+  .scene a.scene-panel:hover img.scene-panel-lit, .scene a.scene-panel:focus-visible img.scene-panel-lit,
+  .scene:has(a.zone[data-glow="glow-tabulae-imagines.png"]:hover) a.scene-panel[href="galerie.html"] img.scene-panel-lit,
+  .scene:has(a.zone[data-glow="glow-contactus-imagines.png"]:hover) a.scene-panel[href="contact-imagines.html"] img.scene-panel-lit,
+  .scene:has(a.zone[data-group="propositum"]:hover) a.scene-panel[href="propositum.html"] img.scene-panel-lit { opacity: 1; }
   .scene:has(a.scene-panel[href="galerie.html"]:is(:hover, :focus-visible)) a.zone[data-glow="glow-tabulae-imagines.png"],
   .scene:has(a.scene-panel[href="contact-imagines.html"]:is(:hover, :focus-visible)) a.zone[data-glow="glow-contactus-imagines.png"],
   .scene:has(a.scene-panel[data-group="propositum"]:is(:hover, :focus-visible)) .zone-glow[data-glow-group="propositum"] { opacity: 1; }
