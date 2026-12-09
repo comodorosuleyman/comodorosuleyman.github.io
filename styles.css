@@ -1520,6 +1520,12 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
   body.comodoro-page .frame-content p { margin-top: 1.4rem; }
   body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: min(36vw, 540px); }
 }
+/* ordinateur étroit (641-800px) : le texte, en rem, passe sur une ligne de
+   plus alors que le cadre rétrécit - la goutte se fait un peu plus petite
+   pour que tout tienne dans la frise. */
+@media (min-width: 641px) and (max-width: 800px) {
+  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 29vw; }
+}
 @media (max-width: 640px) {
   body.comodoro-page .comodoro-art:first-of-type { max-width: 84%; max-height: 58%; }
   body.comodoro-page:not(.galerie-page) .frame-content p { margin-top: auto; }
