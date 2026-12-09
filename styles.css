@@ -1378,19 +1378,15 @@ html:has(.newhome-stage) { background: #000; }
   .mobile-back-arrow { width: 34px; transform: rotate(90deg); }
   .mobile-back-label { width: 52px; }
 }
-/* index dessins : pas encore de version ordinateur - l'affiche mobile,
-   entière, centrée sur fond sombre, en attendant le dessin dédié. */
+/* index dessins (index-imagines.html), version ordinateur : le dessin
+   dédié (index n° 2, accueil-imagines.jpg, même format que l'Index
+   musique) avec ses panneaux rouges cliquables - même mécanique que
+   .scene a.zone (lueur précalculée au survol, chargée seulement ici). */
 @media (min-width: 641px) {
-  body.index-imagines .scene-mobile { display: block; position: fixed; inset: 0; }
-  body.index-imagines .poster-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
-  body.index-imagines .mobile-title-link { position: fixed; left: 50%; top: 2%; width: min(40vw, 420px); transform: translateX(-50%); z-index: 10; }
-  body.index-imagines .mobile-title-img { display: block; width: 100%; }
-  body.index-imagines .mobile-badges { position: fixed; right: 2rem; bottom: 2rem; z-index: 10; display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
-  body.index-imagines .mobile-badges img { display: block; width: auto; height: 34px; }
-  body.index-imagines .mobile-back { display: flex; position: fixed; left: 2rem; bottom: 2rem; flex-direction: column; align-items: center; gap: .3rem; }
-  body.index-imagines .mobile-back img { display: block; }
-  body.index-imagines .mobile-back-arrow { width: 50px; transform: rotate(90deg); }
-  body.index-imagines .mobile-back-label { width: 72px; }
+  .scene a.zone[data-glow="glow-tabulae-imagines.png"] { background-image: url(glow-tabulae-imagines.png?v=1); }
+  .scene a.zone[data-glow="glow-propositum-imagines.png"] { background-image: url(glow-propositum-imagines.png?v=1); }
+  .scene a.zone[data-glow="glow-contactus-imagines.png"] { background-image: url(glow-contactus-imagines.png?v=1); }
+  .scene a.zone[data-glow="glow-comodoro-imagines.png"] { background-image: url(glow-comodoro-imagines.png?v=1); }
 }
 /* Home mobile : IMAGINES sous la plume, MUSICA sous le diapason
    (lettrages dessinés, label-imagines.png / label-musica.png). Placés
