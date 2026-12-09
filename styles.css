@@ -1029,39 +1029,11 @@ body.lightbox-locked { overflow: hidden; }
 .galerie-forward img { transform: rotate(-90deg); }
 .galerie-back:hover img, .galerie-back:focus-visible img,
 .galerie-forward:hover img, .galerie-forward:focus-visible img { opacity: .6; }
-/* logos de contact (mail, Instagram, Facebook) sans texte, sur leur
-   propre ligne SOUS les souris. Deux exemplaires dans le HTML, comme
-   .galerie-pagenav : -in dans la frise (desktop), -out sous le cadre
-   (mobile). Sur desktop, même largeur que les souris. */
-.galerie-social { display: flex; justify-content: center; align-items: center; gap: clamp(.6rem, 3cqw, 1.5rem); }
-.galerie-social-out { display: none; }
-/* desktop : logos remontés (demande explicite - trop bas, le bas du
-   cadre dessiné, irrégulier, mordait dessus) : écart souris/logos
-   resserré et marge sous les logos, en cqw pour suivre la taille du cadre. */
+/* desktop : souris remontées (le bas du cadre dessiné, irrégulier,
+   mordait dessus), marge en cqw pour suivre la taille du cadre. Les logos
+   réseaux sociaux ont été retirés des galeries (renvoi vers Contact(us)). */
 .galerie-pagenav-in { margin-bottom: clamp(.3rem, 1.2cqw, 1rem); }
-.galerie-social-in { margin-bottom: clamp(.3rem, 1.2cqw, 1rem); }
-.galerie-social a { display: block; color: var(--rouge); transition: color .15s ease; }
-.galerie-social a:hover, .galerie-social a:focus-visible { color: #000; }
-.galerie-social svg { display: block; width: clamp(14px, 3.5cqw, 28px); height: auto; aspect-ratio: 1; }
-/* après la règle de base (même spécificité) pour la battre par l'ordre
-   de source : sur mobile, l'exemplaire sous le cadre prend le relais. */
-@media (max-width: 640px) {
-  .galerie-social-in { display: none; }
-  .galerie-social-out { display: flex; gap: 1.1rem; }
-  /* ligne en plus sous les souris : place comptée avant le bandeau,
-     d'où des logos plus petits que les souris sur mobile. */
-  .galerie-social-out svg { width: clamp(14px, 4.6vw, 20px); }
-}
-/* écran trop court pour une ligne de plus (hauteur < ~1.9x largeur :
-   320x568, 375x667...) : les logos se rangent à DROITE des souris, en
-   absolu, pour que les souris ne bougent pas d'un pixel et que la page
-   ne s'allonge pas. */
 .galerie-bottom-out { position: relative; }
-@media (max-width: 640px) and (min-aspect-ratio: 10/19) {
-  /* calés au bord droit de l'écran (demande explicite : le plus à
-     droite possible), loin des souris centrées quelle que soit la page. */
-  .galerie-social-out { position: absolute; top: 50%; right: .9rem; transform: translateY(-50%); gap: .7rem; }
-}
 /* souris de pagination réduites sur mobile : la pleine taille desktop
    (64px + grandes marges) forçait un gros supplément de réserve de
    hauteur sur le plafond du cadre, le rendant nettement plus petit que
