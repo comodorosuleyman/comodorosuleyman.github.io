@@ -973,16 +973,11 @@ body.lightbox-locked { overflow: hidden; }
 .comodoro-gallery-item-reduced { width: 90%; justify-self: center; }
 .comodoro-gallery-item-small { width: 74%; justify-self: center; }
 
-/* galerie.html à galerie-3.html : sur desktop, pas de grand bandeau de
-   liens (ce n'est pas une sous-page "musique") - juste la souris
-   rouge. .galerie-pagenav regroupe retour (gauche) et, sauf sur la
+/* galeries : .galerie-pagenav regroupe retour (gauche) et, sauf sur la
    dernière page, suite (droite, même souris en miroir - la forme est
    symétrique donc rotate(-90deg) EST le miroir de rotate(90deg), pas
-   besoin de scaleX). Sur mobile en revanche on repasse au bandeau
-   habituel (nav.menu) - la souris disparaît, et comme le
-   body:has(nav.menu) générique réserverait le padding-bottom même
-   quand nav.menu est display:none (l'élément existe toujours), on le
-   neutralise sur desktop et on le restaure seulement sous 641px. */
+   besoin de scaleX). Le bandeau habituel (nav.menu) est affiché sur
+   desktop comme sur mobile. */
 /* marges/gap en cqw (taille réelle de .frame-content, container-type:
    inline-size) et non en rem fixe : sur une fenêtre desktop étroite
    (641-1000px), le cadre rétrécit mais ces valeurs fixes ne suivaient
@@ -997,12 +992,9 @@ body.lightbox-locked { overflow: hidden; }
    même endroit sur les deux aurait forcé un compromis unique entre "à
    l'intérieur, grande marge requise" et "en dessous, place comptée". */
 .galerie-pagenav-out { display: none; }
-.galerie-page nav.menu { display: none; }
-.galerie-page:has(nav.menu) { padding-bottom: 0; }
 @media (max-width: 640px) {
   .galerie-pagenav-in { display: none; }
   .galerie-pagenav-out { display: flex; }
-  .galerie-page nav.menu { display: flex; }
   /* même paliers que la règle générique (nav resserrée) - il faut
      redéclarer ici avec le même sélecteur .galerie-page:has(nav.menu)
      pour battre la ligne 914 (toujours active, padding-bottom:0),
@@ -1318,24 +1310,9 @@ html:has(.newhome-stage) { background: #000; }
   .propositum-chaumont-caption { position: absolute; left: auto; right: calc(100% + 6px); bottom: 0; width: 21vw; margin: 0; font-size: min(.58rem, 2.5vw); text-align: right; }
   .propositum-text-b { margin-top: 7%; }
 }
-/* Imagines (3 pages) : même structure sur desktop et mobile - les dessins
-   dans la frise d'abord. Le lien vers Propositum est le nom « Comodoro
-   Süleyman » en rouge (lettrage de l'accueil), qui s'éclaire au survol :
-   desktop, en bas à gauche dans la frise (miroir du renvoi diapason) ;
-   mobile, dans le bandeau du bas (Index + Propositum). */
-.propositum-link, .galerie-index-link { display: none; }
-@media (min-width: 641px) {
-  .propositum-link { display: block; position: absolute; z-index: 2; left: 12.5%; bottom: 13.2%; width: 15%; transition: opacity .15s ease; }
-  .propositum-link:hover, .propositum-link:focus-visible { opacity: .6; }
-  .propositum-link img { display: block; width: 100%; height: auto; }
-  /* galeries (desktop) : « Back to Index » (vers l'index dessins) posé
-     juste au-dessus de Propositum. Le décalage vertical vaut la hauteur
-     du cartouche Propositum (15 % × 200/987) rapportée à la sienne
-     (15,3 % × 200/716), soit 71 %, plus un petit espace. */
-  .galerie-index-link { display: block; position: absolute; z-index: 2; left: 12.5%; bottom: 13.2%; width: 15.3%; transform: translateY(calc(-71% - .5rem)); transition: opacity .15s ease; }
-  .galerie-index-link:hover, .galerie-index-link:focus-visible { opacity: .6; }
-  .galerie-index-link img { display: block; width: 100%; height: auto; }
-}
+/* Tabulae (4 pages) : les dessins dans la frise ; Back to Index,
+   Propositum et Contact(us) dans le bandeau du bas (nav.menu), sur
+   desktop comme sur mobile (demande explicite). */
 /* ===== structure mobile (demande explicite) : Home = plume + diapason
    (dessin de l'ordinateur recadré sur les deux objets et la bestiole) ;
    la plume mène à l'index dessins (index-imagines.html : bestiole dans le
