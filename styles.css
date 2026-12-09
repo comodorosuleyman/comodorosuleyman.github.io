@@ -82,6 +82,8 @@ nav.menu a img { height: 42px; width: auto; display: block; }
 nav.menu a[href^="index"] img { height: 90px; }
 nav.menu a[href^="index"] { margin-right: auto; }
 nav.menu a:hover, nav.menu a:focus-visible { opacity: .6; }
+/* liens masqués d'office (page comodoro : panneaux de l'autre partie) */
+nav.menu a[hidden] { display: none !important; }
 
 @media (min-width: 641px) {
   nav.menu a img { height: 50px; }
@@ -1346,6 +1348,18 @@ html:has(.newhome-stage) { background: #000; }
   .scene .zone-glow { position: absolute; display: block; background: center / 100% 100% no-repeat; opacity: 0; transition: opacity .2s ease; pointer-events: none; }
   .scene .zone-glow[data-glow-group="propositum"] { background-image: url(glow-propositum-groupe-imagines.png?v=3); }
   .scene:has(a.zone[data-group="propositum"]:hover, a.zone[data-group="propositum"]:focus-visible) .zone-glow[data-glow-group="propositum"] { opacity: 1; }
+  /* panneaux Tabulae / Propositum / Contact(us) posés en bas à droite du
+     dessin : ils s'allument au survol avec la zone dessinée qui mène au
+     même endroit (et inversement). */
+  .scene a.scene-panel { position: absolute; display: block; z-index: 1; }
+  .scene a.scene-panel img { display: block; width: 100%; height: auto; transition: filter .2s ease; }
+  .scene a.scene-panel:hover img, .scene a.scene-panel:focus-visible img,
+  .scene:has(a.zone[data-glow="glow-tabulae-imagines.png"]:hover) a.scene-panel[href="galerie.html"] img,
+  .scene:has(a.zone[data-glow="glow-contactus-imagines.png"]:hover) a.scene-panel[href="contact-imagines.html"] img,
+  .scene:has(a.zone[data-group="propositum"]:hover) a.scene-panel[href="propositum.html"] img { filter: brightness(1.35) saturate(1.7); }
+  .scene:has(a.scene-panel[href="galerie.html"]:is(:hover, :focus-visible)) a.zone[data-glow="glow-tabulae-imagines.png"],
+  .scene:has(a.scene-panel[href="contact-imagines.html"]:is(:hover, :focus-visible)) a.zone[data-glow="glow-contactus-imagines.png"],
+  .scene:has(a.scene-panel[data-group="propositum"]:is(:hover, :focus-visible)) .zone-glow[data-glow-group="propositum"] { opacity: 1; }
   /* idem : « Comodoro Süleyman » et la petite tête rouge en bas, vers la page comodoro. */
   .scene .zone-glow[data-glow-group="comodoro"] { background-image: url(glow-comodoro-groupe-imagines.png?v=2); }
   .scene:has(a.zone[data-group="comodoro"]:hover, a.zone[data-group="comodoro"]:focus-visible) .zone-glow[data-glow-group="comodoro"] { opacity: 1; }
@@ -1368,6 +1382,12 @@ html:has(.newhome-stage) { background: #000; }
    deux lignes. */
 nav.menu a img[src^="titre-contactus"] { height: 33px; }
 @media (min-width: 641px) { nav.menu a img[src^="titre-contactus"] { height: 39px; } }
+/* bandeaux de la partie dessins (pas de liens musique) : Tabulae,
+   Propositum et Contact(us) à la même hauteur que les cartouches musique
+   (lettrage plein cadre : 46px ≈ hauteur visible des 50px musique). */
+@media (min-width: 641px) {
+  nav.menu:not(:has(a[href^="audio"], a[href^="video"])) a img:is([src^="titre-tabulae"], [src^="titre-propositum"], [src^="titre-contactus"]) { height: 46px; }
+}
 @media (max-width: 640px) { nav.menu a img[src^="titre-contactus"] { height: 24px; } }
 /* page Comodoro (mobile) : un seul renvoi, Back to Index (demande explicite). */
 @media (max-width: 640px) { nav.menu a.menu-desktop-only { display: none; } }
@@ -1389,6 +1409,13 @@ nav.menu a img[src^="titre-contactus"] { height: 33px; }
   nav.menu:has(.menu-fork) a[href^="index"]:not(.menu-fork) img { height: 32px; }
   nav.menu:has(.menu-fork) a.menu-fork img { height: 32px; }
   nav.menu:has(.menu-fork) a img[src^="titre-propositum"], nav.menu:has(.menu-fork) a img[src^="titre-tabulae"] { height: 22px; }
+}
+/* partie dessins (mobile) : les trois cartouches à la même taille. */
+@media (max-width: 640px) {
+  nav.menu:not(:has(a[href^="audio"], a[href^="video"])) a img:is([src^="titre-tabulae"], [src^="titre-propositum"], [src^="titre-contactus"]) { height: 24px; }
+}
+@media (max-width: 440px) {
+  nav.menu:not(:has(a[href^="audio"], a[href^="video"])) a img:is([src^="titre-tabulae"], [src^="titre-propositum"], [src^="titre-contactus"]) { height: 22px; }
 }
 /* index mobiles : les blancs (souris BACK, panneaux, titre) légèrement
    jaunis, comme le papier des dessins (demande explicite). */

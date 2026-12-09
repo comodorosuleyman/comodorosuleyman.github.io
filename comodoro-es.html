@@ -24,7 +24,7 @@
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="manifest" href="manifest.webmanifest?v=3">
-<link rel="stylesheet" href="styles.css?v=467">
+<link rel="stylesheet" href="styles.css?v=469">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,12 +64,15 @@
 </div>
 <nav class="menu" aria-label="Menú principal">
   <a id="back-index" href="index-es.html"><img src="index-word.png?v=13" alt="Index - Comodoro Süleyman"></a>
-  <a class="menu-desktop-only" href="audio-es.html"><img src="titre-audio.png?v=2" alt="Audio - Comodoro Süleyman"></a>
-  <a class="menu-desktop-only" href="video-es.html"><img src="titre-video.png?v=2" alt="Video - Comodoro Süleyman"></a>
-  <a class="menu-desktop-only" href="codex-es.html"><img src="titre-codex.png?v=2" alt="Codex - Comodoro Süleyman"></a>
-  <a class="menu-desktop-only" href="argumentum-es.html"><img src="titre-argumentum.png?v=2" alt="Argumentum - Comodoro Süleyman"></a>
-  <a class="menu-desktop-only" href="agenda-es.html"><img src="titre-agenda.png?v=2" alt="Agenda - Comodoro Süleyman"></a>
-  <a class="menu-desktop-only" href="contact-es.html"><img src="titre-contactus.png?v=1" alt="Contact - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-musica" href="audio-es.html"><img src="titre-audio.png?v=2" alt="Audio - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-musica" href="video-es.html"><img src="titre-video.png?v=2" alt="Video - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-musica" href="codex-es.html"><img src="titre-codex.png?v=2" alt="Codex - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-musica" href="argumentum-es.html"><img src="titre-argumentum.png?v=2" alt="Argumentum - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-musica" href="agenda-es.html"><img src="titre-agenda.png?v=2" alt="Agenda - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-musica" href="contact-es.html"><img src="titre-contactus.png?v=1" alt="Contact - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-imagines" href="galerie.html" hidden><img src="titre-tabulae.png?v=1" alt="Tabulae - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-imagines" href="propositum-es.html" hidden><img src="titre-propositum.png?v=1" alt="Propositum - Comodoro Süleyman"></a>
+  <a class="menu-desktop-only menu-imagines" href="contact-imagines.html" hidden><img src="titre-contactus.png?v=1" alt="Contact - Comodoro Süleyman"></a>
   <a class="menu-mobile-only menu-fork" href="index-imagines.html" aria-label="Dibujos"><img class="fork-arrow" src="nav-arrow.png?v=3" alt=""><img src="nav-plume.png?v=4" alt=""></a>
   <a class="menu-mobile-only menu-fork" href="index-es.html" aria-label="Música"><img class="fork-arrow" src="nav-arrow.png?v=3" alt=""><img src="nav-diapason.png?v=4" alt=""></a>
 </nav>
@@ -80,6 +83,14 @@
 // bifurcation : seulement vers l'autre partie (diapason depuis les dessins, plume depuis la musique)
 var fromImagines = /[?&]from=imagines\b/.test(location.search);
 if (fromImagines) document.getElementById("back-index").href = "index-imagines.html";
+// bandeau (desktop) : panneaux de la partie d'où l'on vient - dessins
+// (Tabulae, Propositum, Contact(us)) ou musique (Audio... Contact(us)).
+document.querySelectorAll(fromImagines ? "nav.menu a.menu-musica" : "nav.menu a.menu-imagines").forEach(function (a) { a.remove(); });
+if (fromImagines) document.querySelectorAll("nav.menu a.menu-imagines").forEach(function (a) { a.hidden = false; });
+// les drapeaux gardent la provenance
+if (fromImagines) document.querySelectorAll('a[href^="comodoro"]').forEach(function (a) {
+  var h = a.getAttribute("href"); if (/^comodoro(-[a-z]{2})?\.html$/.test(h)) a.setAttribute("href", h + "?from=imagines");
+});
 document.querySelectorAll("nav.menu a.menu-fork").forEach(function (a) {
   var toImagines = a.getAttribute("href") === "index-imagines.html";
   if (toImagines === fromImagines) a.remove();
