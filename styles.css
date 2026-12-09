@@ -1366,10 +1366,13 @@ html:has(.newhome-stage) { background: #000; }
   /* Propositum, les taches rouges du milieu et la langue s'allument
      ensemble (une seule image de lueur) quand on survole l'une des trois
      zones, qui mènent toutes à Propositum. */
-  .scene .zone-glow { position: absolute; display: block; background: url(glow-propositum-groupe-imagines.png?v=2) center / 100% 100% no-repeat; opacity: 0; transition: opacity .2s ease; pointer-events: none; }
+  .scene .zone-glow { position: absolute; display: block; background: center / 100% 100% no-repeat; opacity: 0; transition: opacity .2s ease; pointer-events: none; }
+  .scene .zone-glow[data-glow-group="propositum"] { background-image: url(glow-propositum-groupe-imagines.png?v=2); }
   .scene:has(a.zone[data-group="propositum"]:hover, a.zone[data-group="propositum"]:focus-visible) .zone-glow[data-glow-group="propositum"] { opacity: 1; }
+  /* idem : « Comodoro Süleyman » et la petite tête rouge en bas, vers la page comodoro. */
+  .scene .zone-glow[data-glow-group="comodoro"] { background-image: url(glow-comodoro-groupe-imagines.png?v=1); }
+  .scene:has(a.zone[data-group="comodoro"]:hover, a.zone[data-group="comodoro"]:focus-visible) .zone-glow[data-glow-group="comodoro"] { opacity: 1; }
   .scene a.zone[data-glow="glow-contactus-imagines.png"] { background-image: url(glow-contactus-imagines.png?v=2); }
-  .scene a.zone[data-glow="glow-comodoro-imagines.png"] { background-image: url(glow-comodoro-imagines.png?v=2); }
 }
 /* Home mobile : IMAGINES sous la plume, MUSICA sous le diapason
    (lettrages dessinés, label-imagines.png / label-musica.png). Placés
