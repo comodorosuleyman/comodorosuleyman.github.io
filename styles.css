@@ -640,6 +640,9 @@ nav.menu a[hidden] { display: none !important; }
 .video-facade img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .video-facade svg { position: absolute; left: 50%; top: 50%; width: 26%; height: auto; transform: translate(-50%, -50%); transition: opacity .15s ease; opacity: .9; }
 .video-facade:hover svg, .video-facade:focus-visible svg { opacity: 1; }
+/* desktop : flèche plus discrète (les vidéos ont été agrandies, la flèche
+   à 26 % devenait trop grande) - mobile inchangé (demande explicite). */
+@media (min-width: 641px) { .video-facade svg { width: 15%; } }
 /* mobile : vidéo ouverte en grand par-dessus la page (video-facade.js) -
    les écrans du dessin sont trop petits pour YouTube (200x200px mini). */
 .video-overlay { position: fixed; inset: 0; z-index: 1000; background: #f0d5c2; }
