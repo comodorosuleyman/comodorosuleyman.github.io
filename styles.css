@@ -1384,8 +1384,11 @@ html:has(.newhome-stage) { background: #000; }
    .scene a.zone (lueur précalculée au survol, chargée seulement ici). */
 @media (min-width: 641px) {
   .scene a.zone[data-glow="glow-tabulae-imagines.png"] { background-image: url(glow-tabulae-imagines.png?v=1); }
-  .scene a.zone[data-glow="glow-propositum-imagines.png"] { background-image: url(glow-propositum-imagines.png?v=1); }
-  .scene a.zone[data-glow="glow-langue-imagines.png"] { background-image: url(glow-langue-imagines.png?v=1); }
+  /* Propositum, les taches rouges du milieu et la langue s'allument
+     ensemble (une seule image de lueur) quand on survole l'une des trois
+     zones, qui mènent toutes à Propositum. */
+  .scene .zone-glow { position: absolute; display: block; background: url(glow-propositum-groupe-imagines.png?v=1) center / 100% 100% no-repeat; opacity: 0; transition: opacity .2s ease; pointer-events: none; }
+  .scene:has(a.zone[data-group="propositum"]:hover, a.zone[data-group="propositum"]:focus-visible) .zone-glow[data-glow-group="propositum"] { opacity: 1; }
   .scene a.zone[data-glow="glow-contactus-imagines.png"] { background-image: url(glow-contactus-imagines.png?v=1); }
   .scene a.zone[data-glow="glow-comodoro-imagines.png"] { background-image: url(glow-comodoro-imagines.png?v=1); }
 }
