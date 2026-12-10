@@ -144,12 +144,12 @@ nav.menu a[hidden] { display: none !important; }
   .scene a.zone[data-glow="glow-codex.png"] { background-image: url(glow-codex.png?v=3); }
   .scene a.zone[data-glow="glow-argumentum.png"] { background-image: url(glow-argumentum.png?v=4); }
   .scene a.zone[data-glow="glow-comodoro.png"] { background-image: url(glow-comodoro.png?v=2); }
-  .scene a.zone[data-glow="glow-btn-audio.png"] { background-image: url(glow-btn-audio.png?v=3); }
-  .scene a.zone[data-glow="glow-btn-video.png"] { background-image: url(glow-btn-video.png?v=3); }
-  .scene a.zone[data-glow="glow-btn-codex.png"] { background-image: url(glow-btn-codex.png?v=3); }
-  .scene a.zone[data-glow="glow-btn-argumentum.png"] { background-image: url(glow-btn-argumentum.png?v=3); }
-  .scene a.zone[data-glow="glow-btn-agenda.png"] { background-image: url(glow-btn-agenda.png?v=3); }
-  .scene a.zone[data-glow="glow-btn-contact.png"] { background-image: url(glow-btn-contact.png?v=3); }
+  .scene a.zone[data-glow="glow-btn-audio.png"] { background-image: url(glow-btn-audio.png?v=4); }
+  .scene a.zone[data-glow="glow-btn-video.png"] { background-image: url(glow-btn-video.png?v=4); }
+  .scene a.zone[data-glow="glow-btn-codex.png"] { background-image: url(glow-btn-codex.png?v=4); }
+  .scene a.zone[data-glow="glow-btn-argumentum.png"] { background-image: url(glow-btn-argumentum.png?v=4); }
+  .scene a.zone[data-glow="glow-btn-agenda.png"] { background-image: url(glow-btn-agenda.png?v=4); }
+  .scene a.zone[data-glow="glow-btn-contact.png"] { background-image: url(glow-btn-contact.png?v=4); }
 }
 
 /* sous-pages encadrées (video, audio, comodoro, codex, contact, agenda) :
