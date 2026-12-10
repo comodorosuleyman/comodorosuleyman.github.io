@@ -138,11 +138,11 @@ nav.menu a[hidden] { display: none !important; }
    image:..." inline, qui serait toujours téléchargé même si masqué). */
 @media (min-width: 641px) {
   .scene a.zone[data-glow="glow-video.png"] { background-image: url(glow-video.png?v=3); }
-  .scene a.zone[data-glow="glow-audio.png"] { background-image: url(glow-audio.png?v=3); }
-  .scene a.zone[data-glow="glow-contact.png"] { background-image: url(glow-contact.png?v=3); }
-  .scene a.zone[data-glow="glow-agenda.png"] { background-image: url(glow-agenda.png?v=3); }
+  .scene a.zone[data-glow="glow-audio.png"] { background-image: url(glow-audio.png?v=4); }
+  .scene a.zone[data-glow="glow-contact.png"] { background-image: url(glow-contact.png?v=4); }
+  .scene a.zone[data-glow="glow-agenda.png"] { background-image: url(glow-agenda.png?v=4); }
   .scene a.zone[data-glow="glow-codex.png"] { background-image: url(glow-codex.png?v=3); }
-  .scene a.zone[data-glow="glow-argumentum.png"] { background-image: url(glow-argumentum.png?v=2); }
+  .scene a.zone[data-glow="glow-argumentum.png"] { background-image: url(glow-argumentum.png?v=4); }
   .scene a.zone[data-glow="glow-comodoro.png"] { background-image: url(glow-comodoro.png?v=2); }
   .scene a.zone[data-glow="glow-btn-audio.png"] { background-image: url(glow-btn-audio.png?v=3); }
   .scene a.zone[data-glow="glow-btn-video.png"] { background-image: url(glow-btn-video.png?v=3); }
