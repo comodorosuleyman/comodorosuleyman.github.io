@@ -1528,6 +1528,7 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
 
 /* Page 404 : frise seule, « ERROR 404 » et lien vers le site. Tailles en cqw
    (largeur de .frame-content) pour tenir dans le cadre sans scroll.
-   Un dessin sera ajouté plus tard au-dessus du message. */
+   Dessin « fatal error » (pistolet qui s'enraye) au-dessus du message. */
+.page-404 .nf-art { display: block; width: 62cqw; height: auto; max-height: 55%; object-fit: contain; }
 .page-404 .nf-code { font-family: Georgia, serif; color: var(--rouge, #7a1414); font-size: 13cqw; line-height: 1; letter-spacing: .04em; }
 .page-404 .frame-content .nf-home { font-size: max(.7rem, 3cqw); }
