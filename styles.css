@@ -1531,4 +1531,5 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
    Dessin « fatal error » (pistolet qui s'enraye) au-dessus du message. */
 .page-404 .nf-art { display: block; width: 62cqw; height: auto; max-height: 55%; object-fit: contain; }
 .page-404 .nf-code { font-family: Georgia, serif; color: var(--rouge, #7a1414); font-size: 13cqw; line-height: 1; letter-spacing: .04em; }
-.page-404 .frame-content .nf-home { font-size: max(.7rem, 3cqw); }
+.page-404 .frame-content .nf-home { font-size: max(1.15rem, 4.5cqw); }
+.page-404 .nf-home a, .page-404 .nf-home a:visited { color: #000; font-size: inherit; }
