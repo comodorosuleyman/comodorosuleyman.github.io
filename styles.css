@@ -203,7 +203,7 @@ nav.menu a[hidden] { display: none !important; }
    scrollbar-gutter s'applique aussi à overflow:hidden : la mise en page
    desktop ne bouge pas. */
 .frame-content { position: absolute; inset: 13%; overflow: hidden; scrollbar-gutter: stable both-edges; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.3rem; text-align: center; container-type: inline-size; }
-.codex-art-mobile { box-sizing: border-box; display: none; border: 3px solid #000; box-shadow: 0 4px 14px rgba(0,0,0,.25); }
+.codex-art-mobile { box-sizing: border-box; display: none; }
 @media (max-width: 640px) {
   /* historiquement flex-start ici : le contenu dépassait souvent la zone
      du cadre, et centrer (justify-content:center) rendait le début du
