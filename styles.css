@@ -700,7 +700,7 @@ body.video-page .frame-content { gap: .75rem; justify-content: flex-start; paddi
      seulement par la largeur — un % du cadre suit les deux cas, un vw
      (lié au viewport) ne suivrait que le premier. */
   .comodoro-art { width: auto; height: auto; max-width: 56%; max-height: 34%; }
-  .codex-art-mobile { display: block; width: auto; height: auto; max-width: 74cqw; max-height: 45cqw; transform: translate(9cqw, -5cqw); }
+  .codex-art-mobile { display: block; width: auto; height: auto; max-width: 74cqw; max-height: 45cqw; transform: translate(9cqw, -2.5cqw); }
   /* cqw (largeur réelle de .frame-content), pas vw : sur un écran très
      étroit le texte/la flèche à plancher fixe (1rem/28px) ne rétrécissaient
      plus assez vite, et le contenu dépassait la zone noire du cadre -
