@@ -1526,17 +1526,8 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
   body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 27%; }
 }
 
-/* Page 404 : frise seule, message en 4 langues et retour vers les deux
-   parties du site (étiquettes manuscrites de la Home). Tailles en cqw
+/* Page 404 : frise seule, « ERROR 404 » et lien vers le site. Tailles en cqw
    (largeur de .frame-content) pour tenir dans le cadre sans scroll.
    Un dessin sera ajouté plus tard au-dessus du message. */
-.page-404 .nf-code { font-family: Georgia, serif; color: var(--rouge, #7a1414); font-size: 22cqw; line-height: 1; letter-spacing: .04em; }
-.page-404 .nf-msg { list-style: none; margin: 0; padding: 0; font-family: Georgia, serif; font-style: italic; color: #333; font-size: max(.7rem, 3.6cqw); line-height: 1.5; }
-.page-404 .nf-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2cqw 8cqw; }
-.page-404 .nf-links img { display: block; height: max(26px, 9cqw); width: auto; }
+.page-404 .nf-code { font-family: Georgia, serif; color: var(--rouge, #7a1414); font-size: 13cqw; line-height: 1; letter-spacing: .04em; }
 .page-404 .frame-content .nf-home { font-size: max(.7rem, 3cqw); }
-/* 320×568 : 6px de trop - espacement et « 404 » resserrés. */
-@media (max-width: 360px) {
-  .page-404 .frame-content { gap: .6rem; }
-  .page-404 .nf-code { font-size: 17cqw; }
-}
