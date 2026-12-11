@@ -1384,6 +1384,21 @@ html:has(.newhome-stage) { background: #000; }
   .home-label img { display: block; width: 33vw; height: auto; }
   .home-label-imagines img { width: 36vw; }
 }
+/* Home ordinateur : mêmes lettrages IMAGINES / MUSICA (demande explicite),
+   posés dans la scène de part et d'autre des deux objets, vers l'extérieur
+   (la plume descend presque jusqu'en bas du dessin). Au survol d'un mot,
+   l'objet correspondant s'allume et la bestiole le montre du doigt. */
+@media (min-width: 641px) {
+  .home-label { display: block; position: absolute; z-index: 2; top: 74%; transform: translate(-50%, -50%); }
+  .home-label img { display: block; width: 100%; height: auto; }
+  .home-label-imagines { left: 17%; width: 15%; }
+  .home-label-musica { left: 83%; width: 13.7%; }
+  .newhome-stage:has(.home-label-imagines:is(:hover, :focus-visible)) .newhome-glow-plume,
+  .newhome-stage:has(.home-label-musica:is(:hover, :focus-visible)) .newhome-glow-diapason { opacity: 1; }
+  .newhome-stage:has(.home-label:is(:hover, :focus-visible)) .newhome-mascot-rest { display: none; }
+  .newhome-stage:has(.home-label-imagines:is(:hover, :focus-visible)) .newhome-mascot-left,
+  .newhome-stage:has(.home-label-musica:is(:hover, :focus-visible)) .newhome-mascot-right { display: block; }
+}
 /* CONTACT(US) (nouveau lettrage, plus allongé) : même largeur que
    l'ancien cartouche dans le bandeau, pour ne pas le faire passer sur
    deux lignes. */
