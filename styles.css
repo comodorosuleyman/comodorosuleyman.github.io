@@ -1391,8 +1391,12 @@ html:has(.newhome-stage) { background: #000; }
 @media (min-width: 641px) {
   .home-label { display: block; position: absolute; z-index: 2; top: 74%; transform: translate(-50%, -50%); }
   .home-label img { display: block; width: 100%; height: auto; }
-  .home-label-imagines { left: 17%; width: 15%; }
-  .home-label-musica { left: 83%; width: 13.7%; }
+  .home-label-imagines { left: 17%; width: 19.5%; }
+  .home-label-musica { left: 83%; width: 17.8%; }
+  /* le mot s'allume avec son objet (survol du mot ou de l'objet) */
+  .home-label img { transition: filter .2s ease; }
+  .newhome-stage:has(.newhome-zone-plume:is(:hover, :focus-visible), .home-label-imagines:is(:hover, :focus-visible)) .home-label-imagines img,
+  .newhome-stage:has(.newhome-zone-diapason:is(:hover, :focus-visible), .home-label-musica:is(:hover, :focus-visible)) .home-label-musica img { filter: brightness(1.7) saturate(1.4); }
   .newhome-stage:has(.home-label-imagines:is(:hover, :focus-visible)) .newhome-glow-plume,
   .newhome-stage:has(.home-label-musica:is(:hover, :focus-visible)) .newhome-glow-diapason { opacity: 1; }
   .newhome-stage:has(.home-label:is(:hover, :focus-visible)) .newhome-mascot-rest { display: none; }
