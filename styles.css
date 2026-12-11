@@ -1554,3 +1554,13 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
 .page-404 .nf-code { font-family: Georgia, serif; color: var(--rouge, #7a1414); font-size: 13cqw; line-height: 1; letter-spacing: .04em; }
 .page-404 .frame-content .nf-home { font-size: max(1.15rem, 4.5cqw); }
 .page-404 .nf-home a, .page-404 .nf-home a:visited { color: #000; font-size: inherit; }
+/* l'adresse se lit comme un lien (soulignée, rouge au survol) et un petit
+   bouton à côté la copie dans le presse-papiers (coche après copie). */
+.page-404 .nf-home { display: flex; align-items: center; justify-content: center; gap: .35em; }
+.page-404 .nf-home a { text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .18em; }
+.page-404 .nf-home a:hover, .page-404 .nf-home a:focus-visible { color: var(--rouge, #7a1414); }
+.page-404 .nf-copy { display: inline-flex; padding: .15em; border: 0; background: none; color: #000; cursor: pointer; line-height: 0; }
+.page-404 .nf-copy:hover, .page-404 .nf-copy:focus-visible { color: var(--rouge, #7a1414); }
+.page-404 .nf-copy svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.page-404 .nf-copy .nf-copy-done, .page-404 .nf-copy.is-done .nf-copy-icon { display: none; }
+.page-404 .nf-copy.is-done .nf-copy-done { display: block; color: var(--rouge, #7a1414); }
