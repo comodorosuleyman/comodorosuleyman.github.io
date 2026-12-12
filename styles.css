@@ -603,7 +603,7 @@ nav.menu a[hidden] { display: none !important; }
 /* colonnes empilées (mobile) : l'oiseau remonte juste après les photos de
    concert, entre le Press Kit et le Technical Rider. */
 @media (max-width: 759px) {
-  .tech-col .flyingx { order: -2; margin: 0 auto 2.5rem; }
+  .tech-col .flyingx { order: -2; width: clamp(140px, 45vw, 220px); margin: 0 auto 2.5rem; }
 }
 
 /* page video : silhouettes qui tombent (reprises du dessin de la page
