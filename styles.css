@@ -600,6 +600,11 @@ nav.menu a[hidden] { display: none !important; }
 .press-byline { text-align: right; color: #555; font-style: italic; font-size: .8rem; margin: 1.5rem 0 0; }
 /* posé sous la fiche technique, dans sa colonne. */
 .flyingx { display: block; width: clamp(92px, 16vw, 184px); height: auto; margin: 2rem auto 0; }
+/* colonnes empilées (mobile) : l'oiseau remonte juste après les photos de
+   concert, entre le Press Kit et le Technical Rider. */
+@media (max-width: 759px) {
+  .tech-col .flyingx { order: -2; margin: 0 auto 2.5rem; }
+}
 
 /* page video : silhouettes qui tombent (reprises du dessin de la page
    audio) en haut à gauche, le plus grand possible maintenant que le cadre
