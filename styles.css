@@ -560,6 +560,12 @@ nav.menu a[hidden] { display: none !important; }
 .press-col { display: flex; flex-direction: column; gap: 1.8rem; }
 .press-col .presskit-download-link { margin-bottom: 0; }
 .press-col article + article { padding-top: 1.8rem; border-top: 1px solid #ddd; }
+/* colonnes empilées (mobile) : la flèche Technical Rider passe avant le texte
+   de la fiche, comme celle du Press Kit ; côte à côte, elle reste dessous. */
+@media (max-width: 759px) {
+  .tech-col { display: flex; flex-direction: column; }
+  .tech-col .presskit-download-link { order: -1; align-self: flex-start; }
+}
 .presskit h3 { margin: 0 0 .6rem; font-size: 1.05rem; letter-spacing: .08em; text-transform: uppercase; color: var(--rouge); }
 .presskit p { margin: 0 0 .7rem; line-height: 1.55; color: #222; }
 .presskit p.press-lede { font-size: 1.3rem; color: var(--rouge); }
