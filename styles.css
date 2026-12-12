@@ -601,6 +601,13 @@ nav.menu a[hidden] { display: none !important; }
 .stage-plot-img { display: block; width: 100%; max-width: 300px; height: auto; margin: 0 auto; mix-blend-mode: multiply; }
 .stage-audience { margin: 1rem 0 0; font-size: .8rem; color: #999; border-top: 1px solid #ddd; padding-top: .6rem; }
 @media (min-width: 640px) { .rider-grid { grid-template-columns: 1.3fr 1fr; align-items: start; } }
+/* deux colonnes Press Kit / Technical Rider (desktop) : le plan de scène
+   prend la moitié de la colonne, avec moins de marge autour, pour être lu
+   plus grand. */
+@media (min-width: 760px) {
+  .rider-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+  .stage-plot { padding: 1.2rem 0; }
+}
 .press-byline { text-align: right; color: #555; font-style: italic; font-size: .8rem; margin: 1.5rem 0 0; }
 /* posé sous la fiche technique, dans sa colonne. */
 .flyingx { display: block; width: clamp(92px, 16vw, 184px); height: auto; margin: 2rem auto 0; }
