@@ -580,6 +580,10 @@ nav.menu a[hidden] { display: none !important; }
    absolue, dans la marge réelle de la page plutôt que dans la colonne de
    texte - rien ne bouge dans le texte, à aucune largeur d'écran. */
 .argumentum-ghost { display: block; width: clamp(56px, 9vw, 90px); height: auto; margin: 1.1rem auto 0; }
+/* colonnes empilées (mobile) : le fantôme un peu plus grand */
+@media (max-width: 759px) {
+  .argumentum-ghost { width: clamp(90px, 26vw, 130px); }
+}
 @media (min-width: 1450px) {
   .about-article { position: relative; }
   .argumentum-ghost { position: absolute; left: -134px; top: .15rem; width: 100px; margin: 0; }
