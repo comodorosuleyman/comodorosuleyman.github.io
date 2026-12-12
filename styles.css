@@ -521,12 +521,13 @@ nav.menu a[hidden] { display: none !important; }
    coordonnées relevées pixel par pixel sur argumentum.jpg (2176x2647),
    même technique que .scene a.zone sur l'accueil - un calque précalculé
    (tiago-glow.png, même recadrage exact que la zone ci-dessous, encre
-   repeinte en rouge du site #7a1414, fond rendu transparent par seuil de
-   luminance) apparaît en fondu au survol/focus, comme si l'encre du mot
-   devenait rouge, plutôt qu'un simple rectangle de surlignage. */
+   repeinte en rouge vif, fond rendu transparent par seuil de luminance)
+   apparaît en fondu au survol/focus. Le mot est déjà rouge du site
+   (#7a1414) dans argumentum.jpg et argumentum-mobile.jpg : au survol, il
+   s'allume en rouge plus vif, plutôt qu'un simple rectangle de surlignage. */
 .manuscript-word-link { position: absolute; display: block; background-size: 100% 100%; background-repeat: no-repeat; opacity: 0; transition: opacity .2s ease; }
 .manuscript-word-link:hover, .manuscript-word-link:focus-visible { opacity: 1; }
-.manuscript-word-link-tiago { left: 66.27%; top: 94.12%; width: 13.14%; height: 3.53%; background-image: url(tiago-glow.png?v=2); }
+.manuscript-word-link-tiago { left: 66.27%; top: 94.12%; width: 13.14%; height: 3.53%; background-image: url(tiago-glow.png?v=3); }
 /* transcription/traduction en texte du manuscrit (image, donc non
    traduisible directement) - sous l'image, dans les langues où elle
    est fournie. Distincte du texte courant : italique, plus sobre. */
