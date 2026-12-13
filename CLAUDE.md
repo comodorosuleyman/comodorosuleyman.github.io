@@ -1,6 +1,6 @@
 # Site de Comodoro Süleyman
 
-Site vitrine de Comodoro Süleyman, bassiste, compositeur et dessinateur (projet *Burnin' Chamber Music (!)*, deux morceaux : ce n'est pas un album, ne pas employer ce mot).
+Site vitrine de Comodoro Süleyman, bassiste, compositeur et dessinateur (projet *Burnin' Chamber Music (!)* : pour l'instant une démo de deux morceaux, des extraits ; l'album est à venir. Ne pas présenter la démo comme un album).
 En ligne sur https://comodorosuleyman.com, hébergé par GitHub Pages depuis la branche `master`.
 
 Je parle français : réponds-moi en français.
