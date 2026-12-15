@@ -1101,7 +1101,9 @@ body.lightbox-locked { overflow: hidden; }
   body.galerie-page .frame-page { margin-bottom: 2px; }
   .galerie-pagenav { margin: 0 auto; gap: 1rem; }
   .galerie-pages { gap: .5rem; }
-  .galerie-pages img { height: 20px; }
+  /* 25px = hauteur de la ligne des souris sur les petits écrans : les
+     chiffres grandissent sans pousser la ligne vers le bandeau. */
+  .galerie-pages img { height: 25px; }
   /* taille proportionnelle à la place réellement dispo, pas une valeur
      fixe : réutilise LITTÉRALEMENT la même expression min(96vw*ratio,
      100dvh-réserve) que .frame-page elle-même (ligne ~153), pour que la
@@ -1121,6 +1123,11 @@ body.lightbox-locked { overflow: hidden; }
 }
 @media (min-width: 456px) and (max-width: 640px) {
   .galerie-back img, .galerie-forward img { width: clamp(12px, calc((100dvh - 133.9px - min(96vw * 1.4131, 100dvh - 160px)) / 1.54), 28px); }
+}
+/* écrans mobiles hauts : la ligne des souris fait ~43px, les chiffres
+   peuvent grandir encore sans la pousser. */
+@media (max-width: 640px) and (min-height: 760px) {
+  .galerie-pages img { height: 30px; }
 }
 
 /* même souris/retour, ancrée au bord gauche du dessin lui-même (pas du
