@@ -65,6 +65,7 @@ Je parle français : réponds-moi en français.
 - **Ne jamais faire de `git push` sans mon accord explicite** : un push met le site en ligne immédiatement.
 - Ne pas toucher à `CNAME`, `.nojekyll`, `robots.txt` ni au fichier de vérification Google (`google*.html`) sans raison.
 - `affiche_comodoro.svg` est mon ébauche d'affiche (A2) : aucune page ne l'utilise, mais **ne pas la supprimer** lors d'un nettoyage.
+- `num-1.png` à `num-9.png` (+ versions `-red`) : mes chiffres dessinés à l'encre, pour la pagination de Tabulae. Seuls 1 à 4 sont utilisés ; **5 à 9 sont en réserve** pour de futures pages : ne pas les supprimer lors d'un nettoyage.
 
 ## Mes préférences
 
