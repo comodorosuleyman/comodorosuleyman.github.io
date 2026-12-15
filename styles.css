@@ -1063,6 +1063,14 @@ body.lightbox-locked { overflow: hidden; }
 .galerie-forward img { transform: rotate(-90deg); }
 .galerie-back:hover img, .galerie-back:focus-visible img,
 .galerie-forward:hover img, .galerie-forward:focus-visible img { opacity: .6; }
+/* numéros de page 1-2-3-4 entre les deux souris : liens vers chaque
+   page de Tabulae, la page courante en rouge et non cliquable. Taille
+   calée sur celle des souris (même clamp en cqw) pour ne pas grandir la
+   ligne de pagination - sur mobile, voir la redéfinition plus bas. */
+.galerie-pages { display: flex; align-items: center; gap: clamp(.6rem, 2.5cqw, 1.2rem); font-family: Georgia, serif; font-size: clamp(14px, 3cqw, 22px); line-height: 1; }
+.galerie-pages a { color: #333; text-decoration: none; transition: color .15s ease; }
+.galerie-pages a:hover, .galerie-pages a:focus-visible { color: var(--rouge, #7a1414); }
+.galerie-pages [aria-current="page"] { color: var(--rouge, #7a1414); text-decoration: underline; text-underline-offset: .2em; }
 /* desktop : souris remontées (le bas du cadre dessiné, irrégulier,
    mordait dessus), marge en cqw pour suivre la taille du cadre. Les logos
    réseaux sociaux ont été retirés des galeries (renvoi vers Contact(us)). */
@@ -1090,6 +1098,7 @@ body.lightbox-locked { overflow: hidden; }
      la souris plutôt que de la perdre en marge morte. */
   body.galerie-page .frame-page { margin-bottom: 2px; }
   .galerie-pagenav { margin: 0 auto; gap: 1rem; }
+  .galerie-pages { font-size: 15px; gap: .7rem; }
   /* taille proportionnelle à la place réellement dispo, pas une valeur
      fixe : réutilise LITTÉRALEMENT la même expression min(96vw*ratio,
      100dvh-réserve) que .frame-page elle-même (ligne ~153), pour que la
