@@ -1063,14 +1063,16 @@ body.lightbox-locked { overflow: hidden; }
 .galerie-forward img { transform: rotate(-90deg); }
 .galerie-back:hover img, .galerie-back:focus-visible img,
 .galerie-forward:hover img, .galerie-forward:focus-visible img { opacity: .6; }
-/* numéros de page 1-2-3-4 entre les deux souris : liens vers chaque
-   page de Tabulae, la page courante en rouge et non cliquable. Taille
-   calée sur celle des souris (même clamp en cqw) pour ne pas grandir la
-   ligne de pagination - sur mobile, voir la redéfinition plus bas. */
-.galerie-pages { display: flex; align-items: center; gap: clamp(.6rem, 2.5cqw, 1.2rem); font-family: Georgia, serif; font-size: clamp(14px, 3cqw, 22px); line-height: 1; }
-.galerie-pages a { color: #333; text-decoration: none; transition: color .15s ease; }
-.galerie-pages a:hover, .galerie-pages a:focus-visible { color: var(--rouge, #7a1414); }
-.galerie-pages [aria-current="page"] { color: var(--rouge, #7a1414); text-decoration: underline; text-underline-offset: .2em; }
+/* numéros de page 1-2-3-4 entre les deux souris : chiffres dessinés à
+   l'encre (num-N.png noir, num-N-red.png rouge), liens vers chaque page
+   de Tabulae. Page courante en rouge, non cliquable ; au survol, la
+   version rouge se superpose (même principe que .cross-nav-hover).
+   Hauteur en cqw comme les souris, pour ne pas grandir la ligne. */
+.galerie-pages { display: flex; align-items: center; gap: clamp(.4rem, 1.8cqw, .9rem); }
+.galerie-pages a, .galerie-pages span { position: relative; display: block; }
+.galerie-pages img { display: block; height: clamp(18px, 3.6cqw, 30px); width: auto; }
+.galerie-pages .galerie-num-hover { position: absolute; inset: 0; opacity: 0; transition: opacity .15s ease; }
+.galerie-pages a:hover .galerie-num-hover, .galerie-pages a:focus-visible .galerie-num-hover { opacity: 1; }
 /* desktop : souris remontées (le bas du cadre dessiné, irrégulier,
    mordait dessus), marge en cqw pour suivre la taille du cadre. Les logos
    réseaux sociaux ont été retirés des galeries (renvoi vers Contact(us)). */
@@ -1098,7 +1100,8 @@ body.lightbox-locked { overflow: hidden; }
      la souris plutôt que de la perdre en marge morte. */
   body.galerie-page .frame-page { margin-bottom: 2px; }
   .galerie-pagenav { margin: 0 auto; gap: 1rem; }
-  .galerie-pages { font-size: 15px; gap: .7rem; }
+  .galerie-pages { gap: .5rem; }
+  .galerie-pages img { height: 20px; }
   /* taille proportionnelle à la place réellement dispo, pas une valeur
      fixe : réutilise LITTÉRALEMENT la même expression min(96vw*ratio,
      100dvh-réserve) que .frame-page elle-même (ligne ~153), pour que la
