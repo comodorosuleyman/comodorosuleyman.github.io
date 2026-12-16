@@ -995,11 +995,11 @@ body.lightbox-locked { overflow: hidden; }
 .comodoro-gallery-item img { display: block; width: 100%; height: auto; border: 2px solid #000; border-radius: 2px; box-shadow: 0 2px 8px rgba(0,0,0,.25); transition: transform .15s ease; }
 .comodoro-gallery-item:hover img, .comodoro-gallery-item:focus-visible img { transform: translateY(-3px); }
 /* dessins horizontaux : le poisson (galerie-2) sur la largeur de deux
-   vignettes, le papillon, très allongé (galerie-5), sur toute la largeur
+   vignettes, le papillon, très allongé (galerie-4), sur toute la largeur
    de la grille, pour rester lisibles. */
 .comodoro-gallery-item-wide { grid-column: span 2; }
 .comodoro-gallery-item-full { grid-column: 1 / -1; }
-/* dessins mis en avant (corbeau, page 5 ; portrait violet, page 3) : le
+/* dessins mis en avant (corbeau, page 4 ; portrait violet, page 3) : le
    double des autres, sur 2 colonnes et 2 rangées (la place de 4
    vignettes). Dans le HTML, ils viennent juste après une vignette de
    début de rangée pour que la grille ne dépasse pas 3 rangées. */
@@ -1008,9 +1008,10 @@ body.lightbox-locked { overflow: hidden; }
    de gauche (14, 15, puis Ochii din umbră réduit) tienne à côté de lui,
    sans déborder de la frise. */
 .galerie-p3 .comodoro-gallery-item-big { grid-row: span 3; }
-/* page 5 (œuvres de 2025) : le corbeau, seul sur sa rangée, centré sur
-   la largeur de deux vignettes, le papillon en pleine largeur dessous. */
-.galerie-p5 .comodoro-gallery-item-big { grid-column: 1 / -1; grid-row: auto; width: calc((200% - 2cqw) / 3); justify-self: center; }
+/* page 4 (œuvres de 2025) : le corbeau, seul sur sa rangée, centré sur
+   la largeur de deux vignettes, le papillon en pleine largeur dessous ;
+   l'ensemble est centré verticalement dans la frise, comme les pages 1 et 2. */
+.galerie-p4 .comodoro-gallery-item-big { grid-column: 1 / -1; grid-row: auto; width: calc((200% - 2cqw) / 3); justify-self: center; }
 /* page 3, colonne de gauche : le dessin 15 un peu réduit et Ochii din
    umbră réduit davantage (plus allongé), pour qu'ils aient la même hauteur
    et que la colonne tienne à côté du portrait violet. */
@@ -1054,12 +1055,12 @@ body.lightbox-locked { overflow: hidden; }
 
 /* page 3 (moins remplie) : les dessins restent en haut à gauche du cadre
    (voulu). La page 2, pleine (3 rangées), se comporte comme la page 1. */
-.galerie-p3 .frame-content, .galerie-p4 .frame-content, .galerie-p5 .frame-content { justify-content: flex-start; padding-top: 1%; }
+.galerie-p3 .frame-content { justify-content: flex-start; padding-top: 1%; }
 /* les dessins de la page 3 restent calés en haut (flex-start ci-dessus),
    mais la souris doit rester en bas de la frise comme sur la page 1 -
    margin-top:auto pousse ce dernier enfant flex tout en bas, sans
    toucher à la position du dessin au-dessus. */
-.galerie-p3 .galerie-pagenav-in, .galerie-p4 .galerie-pagenav-in, .galerie-p5 .galerie-pagenav-in { margin-top: auto; }
+.galerie-p3 .galerie-pagenav-in { margin-top: auto; }
 .galerie-back img, .galerie-forward img { display: block; width: clamp(14px, 3.5cqw, 28px); height: auto; transition: opacity .15s ease; }
 .galerie-back img { transform: rotate(90deg); }
 .galerie-forward img { transform: rotate(-90deg); }
@@ -1095,7 +1096,7 @@ body.lightbox-locked { overflow: hidden; }
      et simplifie la page 1 à une seule souris (suite, vers la page 2).
      Les souris de retour des pages 2 et 3 restent, elles servent
      vraiment. Les :not() ciblent donc seulement la page 1. */
-  .galerie-page:not(.galerie-p2):not(.galerie-p3):not(.galerie-p4):not(.galerie-p5) .galerie-back { display: none; }
+  .galerie-page:not(.galerie-p2):not(.galerie-p3):not(.galerie-p4) .galerie-back { display: none; }
   /* la marge basse propre de .frame-page (1rem, ligne ~141) mangeait à
      elle seule une bonne partie du peu de place disponible sous le
      cadre avant le bandeau fixe - la réduire ici redonne cette place à
