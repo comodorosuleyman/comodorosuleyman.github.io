@@ -3,9 +3,10 @@
   var slider = document.getElementById('comodoro-slider');
   if (!items.length || !slider) return;
 
-  // galerie.html / galerie-2.html : continuer vers la page suivante/
-  // précédente au lieu de boucler sur place, pour parcourir TOUTES les
-  // images d'affilée en agrandi, pas seulement celles de la page en cours.
+  // galeries Tabulae : continuer vers la page suivante/précédente au lieu
+  // de boucler sur place, pour parcourir TOUTES les images d'affilée en
+  // agrandi. La boucle se fait sur l'ensemble : après le dernier dessin de
+  // la dernière page, retour au premier de la première (et inversement).
   var gallerySection = document.querySelector('.comodoro-gallery');
   var nextPage = gallerySection && gallerySection.dataset.nextPage;
   var prevPage = gallerySection && gallerySection.dataset.prevPage;
