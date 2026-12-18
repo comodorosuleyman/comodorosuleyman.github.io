@@ -1,7 +1,7 @@
 (function () {
   var items = document.querySelectorAll('.comodoro-gallery-item');
   var slider = document.getElementById('comodoro-slider');
-  if (!items.length || !slider) return;
+  if (!items.length || !slider) { document.documentElement.classList.remove('slide-arrival'); return; }
 
   // galeries Tabulae : continuer vers la page suivante/précédente au lieu
   // de boucler sur place, pour parcourir TOUTES les images d'affilée en
@@ -160,4 +160,7 @@
     if (startIndex >= 0 && startIndex < sources.length) open(startIndex);
     history.replaceState(null, '', window.location.pathname + window.location.search);
   }
+  // la grille, masquée en attendant (classe posée dans le <head>), réapparaît
+  // derrière l'agrandi : visible dès qu'on le ferme.
+  document.documentElement.classList.remove('slide-arrival');
 })();
