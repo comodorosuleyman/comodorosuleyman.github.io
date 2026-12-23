@@ -1355,8 +1355,9 @@ html:has(.newhome-stage) { background: #000; }
 .propositum-b-mobile { display: none; }
 .propositum-chaumont { position: absolute; left: calc(100% + 1.5rem); top: calc(32% - 68px); width: 48px; }
 .propositum-chaumont img { display: block; width: 100%; height: auto; }
-/* mention de l'auteur, sous la sculpture (demande explicite) */
-.propositum-chaumont-caption { display: block; width: 90px; margin-top: .35rem; font-family: Georgia, serif; font-style: italic; font-size: .7rem; line-height: 1.25; color: #555; text-align: left; }
+/* mention de l'auteur : une seule ligne, à gauche de la sculpture et
+   collée contre elle, alignée sur son bas (demande explicite) */
+.propositum-chaumont-caption { position: absolute; right: calc(100% + 5px); bottom: 0; margin: 0; white-space: nowrap; font-family: Georgia, serif; font-style: italic; font-size: .7rem; line-height: 1.25; color: #555; text-align: right; }
 /* grand écran : sculpture décalée à droite et remontée (demande explicite) */
 @media (min-width: 1300px) {
   .propositum-chaumont { left: calc(100% + 2.4rem); }
@@ -1367,7 +1368,8 @@ html:has(.newhome-stage) { background: #000; }
 @media (min-width: 641px) and (max-width: 1299px) {
   .propositum-page .manuscript-wrap { margin-right: 96px; }
   .propositum-chaumont { left: calc(100% + 1rem); }
-  .propositum-chaumont-caption { width: 66px; font-size: .62rem; }
+  /* légende remontée : au ras du bas, elle toucherait la ligne « Chaumont, a » */
+  .propositum-chaumont-caption { bottom: auto; top: 28%; font-size: .62rem; }
 }
 /* mobile (et texte déplié d'Imagines) : texte en deux parties, sculpture
    sous « TOTAL », dans le blanc laissé par les lignes plus courtes. */
@@ -1377,8 +1379,9 @@ html:has(.newhome-stage) { background: #000; }
      dernières lignes (plus courtes) : le texte suivant remonte d'autant
      (demande explicite : moins de vide). */
   .propositum-chaumont { left: 90%; top: 79%; width: 7%; transform: translateX(-50%); }
-  /* mobile : mention à côté de la sculpture (à gauche), pas dessous. */
-  .propositum-chaumont-caption { position: absolute; left: auto; right: calc(100% + 6px); bottom: 0; width: 21vw; margin: 0; font-size: min(.58rem, 2.5vw); text-align: right; }
+  /* légende descendue au ras du pied de la sculpture : plus haut, elle
+     toucherait « I guess. » (blanc trop étroit à côté de la sculpture) */
+  .propositum-chaumont-caption { bottom: -1.1em; font-size: min(.58rem, 2.5vw); }
   .propositum-text-b { margin-top: 7%; }
 }
 /* Tabulae (4 pages) : les dessins dans la frise ; Back to Index,
