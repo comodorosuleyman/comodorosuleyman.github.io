@@ -936,6 +936,22 @@ body.video-page .frame-content { gap: .75rem; justify-content: flex-start; paddi
   body.comodoro-page .comodoro-art { width: auto; height: auto; max-width: min(58%, 420px); max-height: 38vw; }
 }
 
+/* page comodoro : « Comodoro Süleyman is a sailor without a boat. » en
+   lettrage manuscrit (photo de l'artiste, encre détourée sur fond
+   transparent, demande explicite), à la suite de la première phrase
+   restée tapée. Pas de traduction sur les pages fr/es/ro (demande
+   explicite). */
+.comodoro-sailor { display: block; width: min(62%, 400px); height: auto; margin: 0 auto; }
+/* depuis l'ajout du manuscrit, le texte prend plus de hauteur : les
+   dessins peuvent rétrécir (flex-shrink, min-height:0 ; en pratique seul
+   le premier, en gardant ses proportions) juste assez pour que tout
+   tienne dans la frise, sans scroll ; ils gardent leur taille habituelle
+   quand il reste de la place. */
+body.comodoro-page:not(.galerie-page) .comodoro-art { flex-shrink: 1; min-height: 0; }
+@media (max-width: 640px) {
+  .comodoro-sailor { width: 70%; }
+}
+
 /* sélecteur de langue (drapeaux) : version ordi uniquement, en dehors du
    dessin/cadre - coin haut-droit, fixe, au-dessus de tout le reste. */
 .lang-selector {
