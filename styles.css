@@ -955,6 +955,11 @@ body.comodoro-page:not(.galerie-page) .comodoro-art { flex-shrink: 1; min-height
 @media (max-width: 640px) {
   .comodoro-sailor { width: 64%; margin-left: 0; }
 }
+/* le personnage à la goutte, légèrement décalé vers la droite (demande
+   explicite, en écho au lettrage décalé à gauche) : marge gauche sans
+   marge droite, la boîte reste centrée par align-items:center, le dessin
+   glisse donc de la moitié de la marge, soit 7% de la largeur du cadre. */
+body.comodoro-page .comodoro-art.comodoro-art-ink { margin: 0 0 0 14%; }
 
 /* sélecteur de langue (drapeaux) : version ordi uniquement, en dehors du
    dessin/cadre - coin haut-droit, fixe, au-dessus de tout le reste. */
