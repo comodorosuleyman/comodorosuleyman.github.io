@@ -945,19 +945,31 @@ body.video-page .frame-content { gap: .75rem; justify-content: flex-start; paddi
    transparent, demande explicite), à la suite de la première phrase
    restée tapée. Pas de traduction sur les pages fr/es/ro (demande
    explicite). */
-/* décalé vers la gauche, centré au 1/4 de la largeur du cadre (demande
-   explicite) ; marges en % de la largeur de .frame-content : quand le
-   cadre est trop étroit pour le centrer au 1/4, il se cale contre le
-   bord gauche sans dépasser. */
-.comodoro-sailor { display: block; width: min(62%, 400px); height: auto; margin: 0 auto 0 max(0px, calc(25% - min(31%, 200px))); }
-/* depuis l'ajout du manuscrit, le texte prend plus de hauteur : les
-   dessins peuvent rétrécir (flex-shrink, min-height:0 ; en pratique seul
-   le premier, en gardant ses proportions) juste assez pour que tout
+/* le lettrage et le personnage à la goutte partagent un même bloc
+   (.comodoro-ink-wrap, toute la largeur du cadre) : le lettrage y est posé
+   en absolu, à la hauteur du milieu de l'intervalle entre la goutte et le
+   personnage (demande explicite) - dans le dessin vectoriel, la goutte
+   finit à 14,7% de sa hauteur et le personnage commence à 35,1%, le milieu
+   est donc à 24,9%. Le bloc fait exactement la hauteur du dessin, donc
+   top:24.9% + translateY(-50%) centre le lettrage sur ce point. */
+body.comodoro-page:not(.galerie-page) .frame-content { container-type: size; }
+.comodoro-ink-wrap { position: relative; align-self: stretch; display: flex; flex-direction: column; align-items: center; }
+/* horizontalement : centré au 1/4 de la largeur du cadre (demande
+   explicite) ; en % de la largeur du bloc, soit celle de .frame-content :
+   quand le cadre est trop étroit pour le centrer au 1/4, il se cale
+   contre le bord gauche sans dépasser. */
+.comodoro-sailor { position: absolute; top: 24.9%; left: max(0px, calc(25% - min(31%, 200px))); width: min(62%, 400px); height: auto; transform: translateY(-50%); }
+/* les dessins peuvent rétrécir (flex-shrink, min-height:0 ; en pratique
+   seul le premier, en gardant ses proportions) juste assez pour que tout
    tienne dans la frise, sans scroll ; ils gardent leur taille habituelle
    quand il reste de la place. */
 body.comodoro-page:not(.galerie-page) .comodoro-art { flex-shrink: 1; min-height: 0; }
+/* mobile : le dessin est petit, l'intervalle entre goutte et personnage
+   moins haut que le lettrage - celui-ci s'arrête donc avant le bord gauche
+   du dessin (vers 48-49% de la largeur du cadre) pour ne toucher ni la
+   goutte ni la tête. */
 @media (max-width: 640px) {
-  .comodoro-sailor { width: 64%; margin-left: 0; }
+  .comodoro-sailor { width: 46%; left: 0; }
 }
 /* le personnage à la goutte, légèrement décalé vers la droite (demande
    explicite, en écho au lettrage décalé à gauche) : marge gauche sans
@@ -1634,7 +1646,10 @@ body.comodoro-page:not(.galerie-page) .frame-content p { margin-bottom: 0; }
 @media (max-width: 640px) {
   body.comodoro-page .comodoro-art:first-of-type { max-width: 84%; max-height: 58%; }
   body.comodoro-page:not(.galerie-page) .frame-content p { margin-top: auto; }
-  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 27%; }
+  /* 27cqh et non 27% : le dessin est maintenant dans .comodoro-ink-wrap
+     (hauteur automatique, un % n'y aurait aucun effet) - cqh vaut 1% de
+     la hauteur de .frame-content, comme l'ancien 27%. */
+  body.comodoro-page .comodoro-art.comodoro-art-ink { max-height: 27cqh; }
 }
 
 /* Page 404 : frise seule, « ERROR 404 » et lien vers le site. Tailles en cqw
