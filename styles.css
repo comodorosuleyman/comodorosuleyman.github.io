@@ -1398,11 +1398,13 @@ html:has(.newhome-stage) { background: #000; }
    y 663-702, milieu à 682,5 (51,28% de la hauteur), ligne d'écriture à
    702, soit 19,5 px sous le milieu = 0,993% de la largeur de l'image
    (cqw de .propositum-a). Largeur de la sculpture en cqw aussi : elle
-   garde sa taille par rapport au texte manuscrit à toutes les largeurs. */
+   garde sa taille par rapport au texte manuscrit à toutes les largeurs.
+   Légende relevée très légèrement au-dessus de cette ligne d'écriture
+   (0,3cqw, environ 3 px à 1440 px ; demande explicite). */
 @media (min-width: 641px) {
   .propositum-a { container-type: inline-size; }
   .propositum-chaumont { left: calc(100% + 5px); top: 51.28%; width: 4.8cqw; transform: translateY(-50%); }
-  .propositum-chaumont-caption { bottom: calc(50% - .993cqw - .2em); line-height: 1; font-size: clamp(.6rem, .9vw, .8rem); }
+  .propositum-chaumont-caption { bottom: calc(50% - .693cqw - .2em); line-height: 1; font-size: clamp(.6rem, .9vw, .8rem); }
 }
 /* ordinateur étroit : le texte se resserre pour laisser la place de la
    sculpture dans la marge droite. */
