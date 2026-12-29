@@ -220,8 +220,8 @@ nav.menu a[hidden] { display: none !important; }
 }
 .frame-content-top { justify-content: flex-start; padding-top: 2rem; }
 .frame-content p { color: #333; font-size: 1.05rem; margin: 0; }
-.content-link { font-family: Arial, Helvetica, sans-serif; color: var(--rouge); font-weight: 700; text-decoration: none; font-size: clamp(1rem, 4.8vw, 1.6rem); overflow-wrap: anywhere; }
-.phone { font-family: Arial, Helvetica, sans-serif; color: var(--rouge); font-weight: 700; font-size: clamp(1rem, 4.8vw, 1.6rem); white-space: nowrap; }
+.content-link { font-family: Georgia, serif; color: var(--rouge); font-weight: 700; text-decoration: none; font-size: clamp(1rem, 4.8vw, 1.6rem); overflow-wrap: anywhere; }
+.phone { font-family: Georgia, serif; color: var(--rouge); font-weight: 700; font-size: clamp(1rem, 4.8vw, 1.6rem); white-space: nowrap; }
 
 .frame-content embed { box-sizing: border-box; width: 100%; max-width: 500px; height: clamp(220px, 60vw, 420px); border: 1px solid #ccc; }
 
@@ -513,6 +513,10 @@ nav.menu a[hidden] { display: none !important; }
 .legal-page .press-byline { margin-top: 2.5rem; }
 .frame-content .legal-link { align-self: flex-end; font-size: .75rem; margin: 0; }
 .legal-link .content-link { font-size: inherit; }
+/* mentions légales : les liens prennent la taille du texte qui les entoure
+   (la grande taille habituelle de .content-link les faisait ressortir
+   comme des titres au milieu des phrases) */
+.legal-page .content-link { font-size: inherit; }
 /* page "Burnin' Chamber Music (!)" : pas de titre dessiné à la main pour
    celle-ci (page créée pour le référencement, pas tirée du dessin
    original) - plaque de texte simple, même rouge/serif que les autres
@@ -1117,14 +1121,6 @@ body.lightbox-locked { overflow: hidden; }
    mêmes (secondaires face à la frise/galerie). Doit suivre la règle de
    base ci-dessus (même sélecteur) pour la battre via l'ordre de source. */
 @media (max-width: 640px) {
-  /* la souris de retour (gauche) de la page 1 renvoie vers
-     accueil.html, la page d'accueil scindée - un concept
-     desktop uniquement (le mobile a sa propre structure plate, bandeau
-     + badges). Inutile sur mobile : la retirer libère une icône entière
-     et simplifie la page 1 à une seule souris (suite, vers la page 2).
-     Les souris de retour des pages 2 et 3 restent, elles servent
-     vraiment. Les :not() ciblent donc seulement la page 1. */
-  .galerie-page:not(.galerie-p2):not(.galerie-p3):not(.galerie-p4) .galerie-back { display: none; }
   /* la marge basse propre de .frame-page (1rem, ligne ~141) mangeait à
      elle seule une bonne partie du peu de place disponible sous le
      cadre avant le bandeau fixe - la réduire ici redonne cette place à
