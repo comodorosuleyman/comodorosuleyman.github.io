@@ -1390,17 +1390,24 @@ html:has(.newhome-stage) { background: #000; }
 .propositum-chaumont { position: absolute; }
 .propositum-chaumont img { display: block; width: 100%; height: auto; }
 .propositum-chaumont-caption { position: absolute; right: calc(100% + 5px); bottom: 0; margin: 0; white-space: nowrap; font-family: Georgia, serif; font-style: italic; font-size: .7rem; line-height: 1.25; color: #555; text-align: right; }
-/* ordinateur : la sculpture se fond dans le texte manuscrit (demande
-   explicite), dans le blanc laissé à droite par « I guess. » et
-   « I was 8 … inkwell. », calée sur le bord droit du texte ; la légende est
-   posée sur la ligne d'écriture de « I guess. », collée à gauche de la
-   sculpture. Tout en % de l'image du texte (1964×1331 px, lignes mesurées
-   dessus) : l'ensemble suit le texte à toutes les largeurs. Sculpture :
-   x 1842-1905, y 808-988 ; ligne d'écriture de « I guess. » : y 875,
-   soit 37,2% de la hauteur de la sculpture. */
+/* ordinateur : la sculpture en face du mot « TOTAL », dans la marge droite
+   juste après le texte, les deux alignés par le milieu (demande
+   explicite) ; la légende posée sur la ligne d'écriture de « TOTAL »,
+   collée à gauche de la sculpture, dans le blanc de fin de ligne.
+   Mesures sur l'image du texte (1964×1331 px) : « TOTAL » occupe
+   y 663-702, milieu à 682,5 (51,28% de la hauteur), ligne d'écriture à
+   702, soit 19,5 px sous le milieu = 0,993% de la largeur de l'image
+   (cqw de .propositum-a). Largeur de la sculpture en cqw aussi : elle
+   garde sa taille par rapport au texte manuscrit à toutes les largeurs. */
 @media (min-width: 641px) {
-  .propositum-chaumont { left: 93.79%; top: 60.71%; width: 3.208%; }
-  .propositum-chaumont-caption { bottom: calc(62.8% - .2em); line-height: 1; font-size: clamp(.6rem, .9vw, .8rem); }
+  .propositum-a { container-type: inline-size; }
+  .propositum-chaumont { left: calc(100% + 5px); top: 51.28%; width: 4.8cqw; transform: translateY(-50%); }
+  .propositum-chaumont-caption { bottom: calc(50% - .993cqw - .2em); line-height: 1; font-size: clamp(.6rem, .9vw, .8rem); }
+}
+/* ordinateur étroit : le texte se resserre pour laisser la place de la
+   sculpture dans la marge droite. */
+@media (min-width: 641px) and (max-width: 1299px) {
+  .propositum-page .manuscript-wrap { margin-right: 48px; }
 }
 /* mobile (et texte déplié d'Imagines) : texte en deux parties, sculpture
    sous « TOTAL », dans le blanc laissé par les lignes plus courtes. */
