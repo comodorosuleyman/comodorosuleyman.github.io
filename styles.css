@@ -950,15 +950,17 @@ body.video-page .frame-content { gap: .75rem; justify-content: flex-start; paddi
    en absolu, à la hauteur du milieu de l'intervalle entre la goutte et le
    personnage (demande explicite) - dans le dessin vectoriel, la goutte
    finit à 14,7% de sa hauteur et le personnage commence à 35,1%, le milieu
-   est donc à 24,9%. Le bloc fait exactement la hauteur du dessin, donc
-   top:24.9% + translateY(-50%) centre le lettrage sur ce point. */
+   est donc à 24,9%. C'est la 2e ligne du lettrage (« is a sailor without
+   a boat ») qui doit être à ce niveau (demande explicite) : son milieu est
+   à 82,7% de la hauteur de l'image. Le bloc fait exactement la hauteur du
+   dessin, donc top:24.9% + translateY(-82.7%) pose ce milieu sur ce point. */
 body.comodoro-page:not(.galerie-page) .frame-content { container-type: size; }
 .comodoro-ink-wrap { position: relative; align-self: stretch; display: flex; flex-direction: column; align-items: center; }
 /* horizontalement : centré au 1/4 de la largeur du cadre (demande
    explicite) ; en % de la largeur du bloc, soit celle de .frame-content :
    quand le cadre est trop étroit pour le centrer au 1/4, il se cale
    contre le bord gauche sans dépasser. */
-.comodoro-sailor { position: absolute; top: 24.9%; left: max(0px, calc(25% - min(31%, 200px))); width: min(62%, 400px); height: auto; transform: translateY(-50%); }
+.comodoro-sailor { position: absolute; top: 24.9%; left: max(0px, calc(25% - min(31%, 200px))); width: min(62%, 400px); height: auto; transform: translateY(-82.7%); }
 /* les dessins peuvent rétrécir (flex-shrink, min-height:0 ; en pratique
    seul le premier, en gardant ses proportions) juste assez pour que tout
    tienne dans la frise, sans scroll ; ils gardent leur taille habituelle
